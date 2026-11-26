@@ -15,7 +15,7 @@ const PRODUCTS = [
     title: "Refined Gold Bars",
     body: "Available in 1 kg, 12.5 kg, and 100 kg bar weights, subject to formal assay verification.",
     href: "/products/refined-gold-bars",
-    img: "/images/refined-gold-bar-image.jpg",
+    img: "/images/refined-gold-bar-image1.jpg",
     alt: "Refined Gold Bars",
   },
   {
@@ -23,7 +23,7 @@ const PRODUCTS = [
     title: "Raw Gold Bars",
     body: "Unrefined gold bars sourced from our DRC mining hubs and tested prior to export.",
     href: "/products/raw-gold-bars",
-    img: "/images/raw-gold-bar-image.jpg",
+    img: "/images/raw-gold-bar-image1.jpg",
     alt: "Raw Gold Bars",
   },
   {
@@ -31,7 +31,7 @@ const PRODUCTS = [
     title: "Gold Powder & Dust",
     body: "Granular gold dust and powder prepared for international refineries and wholesale buyers.",
     href: "/products/gold-dust-powder",
-    img: "/images/gold-dust-powder-image.jpg",
+    img: "/images/gold-dust-powder-image1.jpg",
     alt: "Gold Powder and Gold Dust",
   },
   {
@@ -39,7 +39,7 @@ const PRODUCTS = [
     title: "Coltan",
     body: "Industrial coltan ore sourced across Eastern DRC for verified global industrial supply chains.",
     href: "/products/coltan",
-    img: "/images/coltan-image.jpg",
+    img: "/images/coltan-image1.jpg",
     alt: "Coltan Mineral Ore",
   },
   {
@@ -47,7 +47,7 @@ const PRODUCTS = [
     title: "Black Stone & Other Minerals",
     body: "Black stone and complementary Congolese mineral resources coordinated for qualified export.",
     href: "/products/black-stone",
-    img: "/images/black-stone-image.jpg",
+    img: "/images/black-stone-image1.jpg",
     alt: "Black Stone and Other Minerals",
   },
 ];

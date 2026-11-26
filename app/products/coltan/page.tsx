@@ -11,14 +11,14 @@ const specs = [
   { label: "Documentation", value: "Export & transport documentation per applicable regulations" },
 ];
 
-const heroImg = "/images/coltan-image.jpg";
+const heroImg = "/images/coltan-image1.jpg";
 const logisticsImg =
   "/images/export-document.png";
 
 export default function ColtanPage() {
   const [submitted, setSubmitted] = useState(false);
   const [selectedImage, setSelectedImage] = useState(heroImg);
-  const galleryImgs = [heroImg, "/images/mining-operations-secondary.jpg", logisticsImg];
+  const galleryImgs = [heroImg, "/images/coltan-image2.jpg", "/images/coltan-image3.jpg"];
   return (
     <div className="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
       <Navbar />

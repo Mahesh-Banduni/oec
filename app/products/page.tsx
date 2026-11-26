@@ -39,7 +39,7 @@ const PRODUCTS = [
     title: "Coltan",
     body: "Congolese coltan mineral ore procured from verified regional hubs with full export documentation.",
     href: "/products/coltan",
-    img: "/images/coltan-image.jpg",
+    img: "/images/coltan-image1.jpg",
     alt: "Coltan Ore",
   },
   {
@@ -47,7 +47,7 @@ const PRODUCTS = [
     title: "Black Stone",
     body: "Black stone mineral specimens sourced across our DRC operational network for industrial buyers.",
     href: "/products/black-stone",
-    img: "/images/black-stone-image.jpg",
+    img: "/images/black-stone-image1.jpg",
     alt: "Black Stone Mineral",
   },
   {

@@ -11,14 +11,14 @@ const specs = [
   { label: "Export & Delivery", value: "Coordinated to buyer's designated destination" },
 ];
 
-const heroImg = "/images/black-stone-image.jpg";
+const heroImg = "/images/black-stone-image1.jpg";
 const logisticsImg =
   "/images/export-document.png";
 
 export default function BlackStonePage() {
   const [submitted, setSubmitted] = useState(false);
   const [selectedImage, setSelectedImage] = useState(heroImg);
-  const galleryImgs = [heroImg, "/images/mineral-rock-secondary.jpg", logisticsImg];
+  const galleryImgs = [heroImg, "/images/black-stone-image2.jpg", "/images/black-stone-image3.jpg"];
   return (
     <div className="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
       <Navbar />
