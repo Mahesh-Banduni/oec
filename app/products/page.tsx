@@ -1,0 +1,122 @@
+import type { Metadata } from "next";
+import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
+import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Products | O.E.C. – Congo Mineral Exportation and Trading",
+  description:
+    "Explore O.E.C.'s range of gold and mineral products: Refined Gold Bars, Raw Gold Bars, Gold Dust & Powder, Coltan, and Black Stone from the DRC.",
+};
+
+const PRODUCTS = [
+  {
+    kicker: "Purities: 995 · 999 · 999.9",
+    title: "Refined Gold Bars",
+    body: "Refined gold bullion bars available in 1 kg, 12.5 kg, and 100 kg sizes for international wholesale buyers.",
+    href: "/products/refined-gold-bars",
+    img: "/images/refined-gold-bar-image1.jpg",
+    alt: "Refined Gold Bars",
+  },
+  {
+    kicker: "Unrefined Bullion",
+    title: "Raw Gold",
+    body: "Raw gold bars sourced from DRC mining regions including Luhihi and Kamituga, verified using gold-testing equipment.",
+    href: "/products/raw-gold-bars",
+    img: "/images/raw-gold-bar-image1.jpg",
+    alt: "Raw Gold Bars",
+  },
+  {
+    kicker: "Alluvial Gold",
+    title: "Gold Dust / Powder",
+    body: "Natural gold dust and powder prepared for assay testing and wholesale export coordination above 200 kg.",
+    href: "/products/gold-dust-powder",
+    img: "/images/gold-dust-powder-image1.jpg",
+    alt: "Gold Dust and Powder",
+  },
+  {
+    kicker: "Industrial Mineral",
+    title: "Coltan",
+    body: "Congolese coltan mineral ore procured from verified regional hubs with full export documentation.",
+    href: "/products/coltan",
+    img: "/images/coltan-image.jpg",
+    alt: "Coltan Ore",
+  },
+  {
+    kicker: "Mineral Resource",
+    title: "Black Stone",
+    body: "Black stone mineral specimens sourced across our DRC operational network for industrial buyers.",
+    href: "/products/black-stone",
+    img: "/images/black-stone-image.jpg",
+    alt: "Black Stone Mineral",
+  },
+  {
+    kicker: "Custom Sourcing",
+    title: "Other Minerals",
+    body: "Additional Congolese mineral resources available upon commercial enquiry and specification verification.",
+    href: "/contact",
+    img: "/images/mineral-processing.png",
+    alt: "Other Mineral Resources",
+    ctaLabel: "Enquire for Availability",
+  },
+];
+
+export default function ProductsPage() {
+  return (
+    <>
+      <Navbar />
+      <main className="flex-1">
+        {/* ── Hero ── */}
+        <section className="bg-primary text-on-primary py-scale-lg-20 lg:py-scale-lg-24 border-b border-primary-container!">
+          <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 flex flex-col gap-scale-sm-4 max-w-3xl">
+            <span className="kicker-gold tracking-widest">Mineral Catalogue</span>
+            <h1 className="font-headline font-bold! text-[28px] leading-[36px] lg:text-[44px] lg:leading-[52px] text-on-primary!">
+              Our Products
+            </h1>
+            <p className="para-text-1 text-on-primary/80!">
+              Explore our range of gold and mineral products. All product availability and specifications are subject to formal verification and confirmation.
+            </p>
+          </div>
+        </section>
+
+        {/* ── Catalogue Grid ── */}
+        <section className="bg-surface-container-low py-scale-lg-20">
+          <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-scale-md-8 items-stretch">
+            {PRODUCTS.map((p) => (
+              <article key={p.href + p.title} className="card-action">
+                <div className="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+                  <img src={p.img} alt={p.alt} className="w-full h-full object-cover" />
+                </div>
+                <div className="p-scale-sm-6 flex flex-col flex-1 gap-scale-sm-3">
+                  <span className="kicker tabular-nums">{p.kicker}</span>
+                  <h2 className="text-deep-navy!">{p.title}</h2>
+                  <p className="para-text-3 flex-1">{p.body}</p>
+                  <footer className="pt-scale-sm-4 border-t border-outline-variant!">
+                    <Link href={p.href} className="inline-flex items-center gap-scale-sm-2 font-label font-semibold text-[14px] leading-[20px] tracking-[0.2px] text-deep-navy hover:text-accent transition-colors duration-150">
+                      {p.ctaLabel ?? "View Details & Quote"}
+                      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                      </svg>
+                    </Link>
+                  </footer>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        {/* ── Enquiry CTA ── */}
+        <section className="bg-surface py-scale-lg-20 border-t border-outline-variant!">
+          <div className="max-w-4xl mx-auto px-scale-sm-6 lg:px-scale-md-8 text-center flex flex-col items-center gap-scale-sm-5">
+            <h2>Looking for a Specific Mineral Product?</h2>
+            <p className="para-text-2 max-w-xl">
+              Submit your required specifications, purity, and volume to receive a direct response from our trade coordination team.
+            </p>
+            <Link href="/contact" className="btn-secondary">Send Your Enquiry</Link>
+          </div>
+        </section>
+      </main>
+      <Footer />
+    </>
+  );
+}

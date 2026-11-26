@@ -1,0 +1,173 @@
+import type { Metadata } from "next";
+import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
+import Link from "next/link";
+
+export const metadata: Metadata = {
+  title: "Trade & Operations | O.E.C. – Congo Mineral Exportation and Trading",
+  description:
+    "O.E.C.'s six-step trade process: sourcing from five DRC hubs, assay testing, buyer verification in Kampala, export documentation, and international delivery.",
+};
+
+const PROCESS = [
+  {
+    step: "Step 1 · Sourcing",
+    title: "Mineral Procurement",
+    body: "Direct procurement from Luhihi, Kamituga, Bukavu, Lubumbashi, and Kolwezi.",
+  },
+  {
+    step: "Step 2 · Assay",
+    title: "Testing & Verification",
+    body: "Purity and weight testing using gold-testing equipment, with client-witnessed inspection available.",
+  },
+  {
+    step: "Step 3 · Consultation",
+    title: "Buyer Verification",
+    body: "In-person discussions and product verification at our Kampala international office.",
+  },
+  {
+    step: "Step 4 · Compliance",
+    title: "Export Documentation",
+    body: "Preparation of required export documentation subject to applicable legal and regulatory frameworks.",
+  },
+  {
+    step: "Step 5 · Allocation",
+    title: "Wholesale Consolidation",
+    body: "Supply coordination typically structured for quantities exceeding 200 kg.",
+  },
+  {
+    step: "Step 6 · Delivery",
+    title: "Logistics Coordination",
+    body: "Where mutually agreed, coordinated transportation to the buyer's designated destination.",
+  },
+];
+
+export default function TradeOperationsPage() {
+  return (
+    <>
+      <Navbar />
+      <main className="flex-1">
+        {/* ── Hero ── */}
+        <section className="relative bg-primary text-on-primary py-scale-lg-20 lg:py-scale-lg-28 border-b border-primary-container! overflow-hidden">
+          <img
+            src="/images/t&o-hero-image.jpg"
+            alt="Industrial processing facility supporting export operations"
+            className="absolute inset-0 w-full h-full object-cover opacity-20"
+          />
+          <div className="relative max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 flex flex-col gap-scale-sm-4 max-w-3xl">
+            <span className="kicker-gold tracking-widest">Global Logistics &amp; Sourcing</span>
+            <h1 className="font-headline font-bold! text-[28px] leading-[36px] lg:text-[44px] lg:leading-[52px] text-on-primary!">
+              Connecting African Mineral Resources to Global Markets.
+            </h1>
+            <p className="para-text-1 text-on-primary/85!">
+              Structured sourcing across five DRC operational hubs, quality verification with dedicated testing equipment, and coordinated international export delivery.
+            </p>
+          </div>
+        </section>
+
+        {/* ── Sourcing Visual ── */}
+        <section className="bg-surface-container-low py-scale-lg-20 border-b border-outline-variant!">
+          <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-center">
+            <div className="lg:col-span-6">
+              <div className="rounded-md overflow-hidden border border-outline-variant!">
+                <img
+                  src="/images/industrial-equipment.png"
+                  alt="Industrial processing equipment"
+                  className="w-full aspect-[4/3] object-cover"
+                />
+              </div>
+            </div>
+            <div className="lg:col-span-6 flex flex-col gap-scale-sm-5">
+              <span className="kicker">Sourcing &amp; Procurement</span>
+              <h2>Direct DRC Procurement Network</h2>
+              <p className="para-text-2">
+                Our sourcing operations span Bukavu, Kamituga, Lubumbashi, Luhihi, and Kolwezi. At our Luhihi operation, we report receiving approximately 7.5 kg of gold per day, enabling reliable wholesale supply coordination for orders exceeding 200 kg.
+              </p>
+              <p className="para-text-2">
+                Every consignment undergoes documentation checks and weight verification prior to international transit.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* ── Map & Markets ── */}
+        <section className="bg-surface py-scale-lg-20">
+          <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-center">
+            <div className="lg:col-span-6 flex flex-col gap-scale-sm-6">
+              <span className="kicker">Regional Footprint</span>
+              <h2>Operational Locations &amp; Export Markets</h2>
+              <p className="para-text-2">
+                O.E.C. operates across key mining and trading corridors in the Democratic Republic of the Congo, anchored by our international client office in Kampala, Uganda.
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-scale-sm-4">
+                {[
+                  { label: "DRC Operational Hubs", value: "Bukavu · Kamituga · Lubumbashi · Luhihi · Kolwezi" },
+                  { label: "Luhihi Daily Intake", value: "Approx. 7.5 kg gold per day" },
+                  { label: "Primary Export Markets", value: "Kampala (Uganda) · Bujumbura (Burundi) · Nigeria" },
+                  { label: "Global Buyer Reach", value: "Canada · Algeria · 15+ Wholesale Buyers / Year" },
+                ].map((item) => (
+                  <div key={item.label} className="card-flat p-scale-sm-4">
+                    <span className="kicker">{item.label}</span>
+                    <p className="font-body font-medium text-[14px] leading-[20px] text-deep-navy mt-scale-sm-1 tabular-nums">{item.value}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div className="lg:col-span-6">
+              <div className="rounded-md overflow-hidden border border-outline-variant!">
+                <img
+                  src="/images/regional-office-image.jpg"
+                  alt="O.E.C. Central and East Africa Trade Corridors"
+                  className="w-full aspect-video object-cover"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* ── Six-Step Process ── */}
+        <section className="bg-surface-container-low py-scale-lg-20 border-y border-outline-variant!">
+          <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 flex flex-col gap-scale-md-12">
+            <div className="max-w-2xl flex flex-col gap-scale-sm-2">
+              <span className="kicker">End-to-End Execution</span>
+              <h2>Our Six-Step Trade Process</h2>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-scale-sm-6">
+              {PROCESS.map((step) => (
+                <div key={step.step} className="bg-surface border border-outline-variant! rounded-md p-scale-sm-6 flex flex-col gap-scale-sm-2">
+                  <span className="kicker">{step.step}</span>
+                  <h3 className="font-title! font-semibold text-[16px]! leading-[24px]! text-deep-navy!">{step.title}</h3>
+                  <p className="para-text-3">{step.body}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* ── CTA ── */}
+        <section className="bg-surface py-scale-lg-20">
+          <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-center">
+            <div className="lg:col-span-6">
+              <img
+                src="/images/mineral-processing.png"
+                alt="Industrial processing equipment in a refinery"
+                className="w-full aspect-video object-cover rounded-md border border-outline-variant!"
+              />
+            </div>
+            <div className="lg:col-span-6 flex flex-col gap-scale-sm-5">
+              <span className="kicker">Quality &amp; Logistics</span>
+              <h2>Transparent Export Coordination</h2>
+              <p className="para-text-2">
+                Every transaction is supported by clear communication, verifiable testing, and coordinated logistics. Contact our team to discuss your procurement schedule or arrange a meeting in Kampala.
+              </p>
+              <Link href="/contact" className="btn-secondary self-start">
+                Coordinate With Our Trade Desk
+              </Link>
+            </div>
+          </div>
+        </section>
+      </main>
+      <Footer />
+    </>
+  );
+}
