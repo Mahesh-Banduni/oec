@@ -117,7 +117,7 @@ export default function TradeOperationsPage() {
               <div className="rounded-md overflow-hidden border border-outline-variant!">
                 <img
                   src="/images/regional-office-image.png"
-                  alt="O.E.C. Central and East Africa Trade Corridors"
+                  alt="O.E.C. Central and East Africa Trade Corridor"
                   className="w-full aspect-video object-cover"
                 />
               </div>
