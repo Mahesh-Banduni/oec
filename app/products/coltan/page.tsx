@@ -1,6 +1,8 @@
 "use client";
 import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
+import ProductImageGallery from "@/app/components/ProductImageGallery";
+import RelatedMineralProducts from "@/app/components/RelatedMineralProducts";
 import Link from "next/link";
 import { useState } from "react";
 
@@ -17,7 +19,6 @@ const logisticsImg =
 
 export default function ColtanPage() {
   const [submitted, setSubmitted] = useState(false);
-  const [selectedImage, setSelectedImage] = useState(heroImg);
   const galleryImgs = [heroImg, "/images/oec-congo-coltan-mineral-ore-2.jpg", "/images/oec-congo-coltan-mineral-ore-3.jpg"];
   return (
     <div className="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
@@ -36,23 +37,7 @@ export default function ColtanPage() {
         <section className="bg-surface py-scale-lg-16 lg:py-scale-lg-20">
           <div className="section-container grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-start">
             <div className="lg:col-span-6 flex flex-col gap-scale-sm-4">
-              <div className="rounded-md overflow-hidden border border-outline-variant! bg-surface-container">
-                <img src={selectedImage} alt="O.E.C. coltan mineral ore sourced in the DRC" className="w-full aspect-[4/3] object-cover" />
-              </div>
-              <div className="grid grid-cols-3 gap-scale-sm-4">
-                {galleryImgs.map((img, i) => (
-                  <button
-                    type="button"
-                    key={i}
-                    onClick={() => setSelectedImage(img)}
-                    aria-label={`View gallery image ${i + 1}`}
-                    aria-pressed={selectedImage === img}
-                    className={`rounded overflow-hidden border cursor-pointer transition-colors ${selectedImage === img ? "border-2 border-accent!" : "border-outline-variant!"}`}
-                  >
-                    <img src={img} alt={`O.E.C. DRC coltan mineral ore gallery view ${i + 1}`} className="w-full aspect-[4/3] object-cover" />
-                  </button>
-                ))}
-              </div>
+              <ProductImageGallery images={galleryImgs} alt="O.E.C. coltan mineral ore sourced in the DRC" />
             </div>
             <div className="lg:col-span-6 flex flex-col gap-scale-sm-6">
               <div className="flex flex-col gap-scale-sm-2">
@@ -60,7 +45,7 @@ export default function ColtanPage() {
                 <h1 className="h1 text-primary">Coltan</h1>
               </div>
               <p className="para-text-1 text-on-surface-variant">
-                Industrial coltan mineral ore sourced across O.E.C.'s Congolese operational network, supported
+                Industrial coltan mineral ore sourced across O.E.C.&apos;s Congolese operational network, supported
                 by export documentation and coordinated international logistics.
               </p>
               <div className="w-full border border-outline-variant! rounded-md overflow-hidden bg-surface">
@@ -97,7 +82,7 @@ export default function ColtanPage() {
               <h2 className="h2 text-primary">Verification & Export Coordination</h2>
               <p className="para-text-2 text-on-surface-variant">
                 O.E.C. maintains required export and transportation documentation in accordance with applicable
-                legal and regulatory frameworks, coordinating delivery to the buyer's designated destination.
+                legal and regulatory frameworks, coordinating delivery to the buyer&apos;s designated destination.
               </p>
             </div>
             <div className="lg:col-span-5">
@@ -160,27 +145,11 @@ export default function ColtanPage() {
           </div>
         </section>
 
-        {/* Related Products */}
-        <section className="bg-surface-container-low py-scale-lg-16 border-t border-outline-variant!">
-          <div className="section-container flex flex-col gap-scale-md-8">
-            <h2 className="h3 text-primary">Related Mineral Products</h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-scale-sm-6">
-              {[
-                { href: "/products/black-stone", img: "/images/oec-congo-black-stone-mineral-specimen-1.jpg", title: "Black Stone", sub: "Congolese mineral resource" },
-                { href: "/products/refined-gold-bars", img: "/images/oec-drc-refined-gold-bullion-bar-1.jpg", title: "Refined Gold Bars", sub: "995, 999, 999.9 purities" },
-                { href: "/products/raw-gold-bars", img: "/images/oec-drc-raw-gold-bullion-bar-1.jpg", title: "Raw Gold Bars", sub: "Unrefined DRC gold bullion" },
-              ].map((p) => (
-                <Link key={p.href} href={p.href} className="bg-surface border border-outline-variant! rounded-md p-scale-sm-5 flex items-center gap-scale-sm-4 hover:border-accent! transition-colors">
-                  <img src={p.img} alt={`O.E.C. ${p.title} mineral product`} className="w-scale-lg-20 h-scale-lg-20 rounded object-cover shrink-0" />
-                  <div>
-                    <h3 className="font-headline font-semibold text-[20px]! leading-[28px]! text-primary">{p.title}</h3>
-                    <p className="para-text-4 text-on-surface-variant">{p.sub}</p>
-                  </div>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
+        <RelatedMineralProducts products={[
+          { href: "/products/black-stone", img: "/images/oec-congo-black-stone-mineral-specimen-1.jpg", title: "Black Stone", sub: "Congolese mineral resource" },
+          { href: "/products/refined-gold-bars", img: "/images/oec-drc-refined-gold-bullion-bar-1.jpg", title: "Refined Gold Bars", sub: "995, 999, 999.9 purities" },
+          { href: "/products/raw-gold-bars", img: "/images/oec-drc-raw-gold-bullion-bar-1.jpg", title: "Raw Gold Bars", sub: "Unrefined DRC gold bullion" },
+        ]} />
       </main>
       <Footer />
     </div>

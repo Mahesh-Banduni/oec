@@ -247,16 +247,19 @@ export default function HomePage() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-scale-sm-6 items-stretch">
               {PRODUCTS.map((p) => (
-                <article key={p.href} className="card-action">
-                  <div className="aspect-[4/3] w-full overflow-hidden bg-surface-container">
-                    <img src={p.img} alt={p.alt} className="w-full h-full object-cover" />
+                <article key={p.href} className="card-action group">
+                  <div className="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+                    <img src={p.img} alt={p.alt} className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]" />
+                    <span className="absolute left-scale-sm-4 top-scale-sm-4 rounded-full bg-surface/95 px-scale-sm-3 py-scale-sm-1 font-label text-[11px] leading-[16px] font-semibold uppercase tracking-[0.5px] text-primary shadow-sm">
+                      Verified Supply
+                    </span>
                   </div>
-                  <div className="p-scale-sm-6 flex flex-col flex-1 gap-scale-sm-3">
-                    <span className="kicker tabular-nums">{p.kicker}</span>
-                    <h3 className="text-deep-navy!">{p.title}</h3>
-                    <p className="para-text-3 flex-1">{p.body}</p>
-                    <footer className="pt-scale-sm-4 border-t border-outline-variant!">
-                      <Link href={p.href} className="inline-flex items-center gap-scale-sm-2 font-label font-semibold text-[14px] leading-[20px] tracking-[0.2px] text-deep-navy hover:text-accent transition-colors duration-150">
+                  <div className="p-scale-sm-5 lg:p-scale-sm-6 flex flex-col flex-1">
+                    <span className="kicker tabular-nums mb-scale-sm-2">{p.kicker}</span>
+                    <h3 className="text-deep-navy! text-[22px]! leading-[30px]!">{p.title}</h3>
+                    <p className="para-text-3 mt-scale-sm-2 flex-1">{p.body}</p>
+                    <footer className="mt-scale-sm-5 pt-scale-sm-4 border-t border-outline-variant!">
+                      <Link href={p.href} className="flex w-full items-center justify-between rounded-[6px] bg-primary px-scale-sm-4 py-scale-sm-3 font-label font-semibold text-[14px] leading-[20px] text-on-primary transition-colors duration-150 hover:bg-primary-container">
                         View Details
                         <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                           <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />

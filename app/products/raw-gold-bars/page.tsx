@@ -1,6 +1,8 @@
 "use client";
 import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
+import ProductImageGallery from "@/app/components/ProductImageGallery";
+import RelatedMineralProducts from "@/app/components/RelatedMineralProducts";
 import Link from "next/link";
 import { useState } from "react";
 
@@ -16,7 +18,6 @@ const heroImg = "/images/oec-drc-raw-gold-bullion-bar-1.jpg";
 
 export default function RawGoldBarsPage() {
   const [submitted, setSubmitted] = useState(false);
-  const [selectedImage, setSelectedImage] = useState(heroImg);
   const galleryImgs = [heroImg, "/images/oec-drc-raw-gold-bullion-bar-2.png", "/images/oec-drc-raw-gold-bullion-bar-3.png"];
   return (
     <div className="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
@@ -35,23 +36,7 @@ export default function RawGoldBarsPage() {
         <section className="bg-surface py-scale-lg-16 lg:py-scale-lg-20">
           <div className="section-container grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-start">
             <div className="lg:col-span-6 flex flex-col gap-scale-sm-4">
-              <div className="rounded-md overflow-hidden border border-outline-variant! bg-surface-container">
-                <img src={selectedImage} alt="O.E.C. raw unrefined gold bars sourced in the DRC" className="w-full aspect-[4/3] object-cover" />
-              </div>
-              <div className="grid grid-cols-3 gap-scale-sm-4">
-                {galleryImgs.map((img, i) => (
-                  <button
-                    type="button"
-                    key={i}
-                    onClick={() => setSelectedImage(img)}
-                    aria-label={`View gallery image ${i + 1}`}
-                    aria-pressed={selectedImage === img}
-                    className={`rounded overflow-hidden border cursor-pointer transition-colors ${selectedImage === img ? "border-2 border-accent!" : "border-outline-variant!"}`}
-                  >
-                    <img src={img} alt={`O.E.C. raw DRC gold bullion bar gallery view ${i + 1}`} className="w-full aspect-[4/3] object-cover" />
-                  </button>
-                ))}
-              </div>
+              <ProductImageGallery images={galleryImgs} alt="O.E.C. raw unrefined gold bars sourced in the DRC" />
             </div>
             <div className="lg:col-span-6 flex flex-col gap-scale-sm-6">
               <div className="flex flex-col gap-scale-sm-2">
@@ -59,7 +44,7 @@ export default function RawGoldBarsPage() {
                 <h1 className="h1 text-primary">Raw Gold Bars</h1>
               </div>
               <p className="para-text-1 text-on-surface-variant">
-                Unrefined raw gold bars sourced from O.E.C.'s mining network across Luhihi, Kamituga, and
+                Unrefined raw gold bars sourced from O.E.C.&apos;s mining network across Luhihi, Kamituga, and
                 Eastern DRC, tested on site and prepared for international refineries and wholesale buyers.
               </p>
               <div className="w-full border border-outline-variant! rounded-md overflow-hidden bg-surface">
@@ -160,27 +145,11 @@ export default function RawGoldBarsPage() {
           </div>
         </section>
 
-        {/* Related Products */}
-        <section className="bg-surface-container-low py-scale-lg-16 border-t border-outline-variant!">
-          <div className="section-container flex flex-col gap-scale-md-8">
-            <h2 className="h3 text-primary">Related Mineral Products</h2>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-scale-sm-6">
-              {[
-                { href: "/products/refined-gold-bars", img: "/images/oec-drc-refined-gold-bullion-bar-1.jpg", title: "Refined Gold Bars", sub: "995, 999, 999.9 purities" },
-                { href: "/products/gold-dust-powder", img: "/images/oec-drc-gold-dust-powder-1.jpg", title: "Gold Dust & Powder", sub: "Alluvial gold for refineries" },
-                { href: "/products/coltan", img: "/images/oec-congo-coltan-mineral-ore-1.jpg", title: "Coltan Ore", sub: "Strategic industrial mineral" },
-              ].map((p) => (
-                <Link key={p.href} href={p.href} className="bg-surface border border-outline-variant! rounded-md p-scale-sm-5 flex items-center gap-scale-sm-4 hover:border-accent! transition-colors">
-                  <img src={p.img} alt={`O.E.C. ${p.title} mineral product`} className="w-scale-lg-20 h-scale-lg-20 rounded object-cover shrink-0" />
-                  <div>
-                    <h3 className="font-headline font-semibold text-[20px]! leading-[28px]! text-primary">{p.title}</h3>
-                    <p className="para-text-4 text-on-surface-variant">{p.sub}</p>
-                  </div>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
+        <RelatedMineralProducts products={[
+          { href: "/products/refined-gold-bars", img: "/images/oec-drc-refined-gold-bullion-bar-1.jpg", title: "Refined Gold Bars", sub: "995, 999, 999.9 purities" },
+          { href: "/products/gold-dust-powder", img: "/images/oec-drc-gold-dust-powder-1.jpg", title: "Gold Dust & Powder", sub: "Alluvial gold for refineries" },
+          { href: "/products/coltan", img: "/images/oec-congo-coltan-mineral-ore-1.jpg", title: "Coltan Ore", sub: "Strategic industrial mineral" },
+        ]} />
       </main>
       <Footer />
     </div>

@@ -1528,6 +1528,18 @@ section[id] {
     @apply border border-outline-variant rounded-md bg-surface;
   }
 
+  .card-action {
+    @apply flex h-full flex-col overflow-hidden rounded-md border border-outline-variant bg-surface;
+    box-shadow: 0 1px 2px rgb(15 23 42 / 0.04);
+    transition: border-color 150ms ease-out, box-shadow 150ms ease-out, transform 150ms ease-out;
+  }
+
+  .card-action:hover {
+    @apply border-accent/45;
+    box-shadow: 0 12px 28px rgb(15 23 42 / 0.10);
+    transform: translateY(-3px);
+  }
+
   .btn-primary,
   .btn-secondary,
   .btn-outline,
