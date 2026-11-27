@@ -103,7 +103,7 @@ export default function AboutPage() {
             <div className="lg:col-span-6">
               <div className="rounded-md overflow-hidden border border-outline-variant!">
                 <img
-                  src="/images/about-us-image.jpg"
+                  src="/images/about-us-image.png"
                   alt="Industrial processing facility"
                   className="w-full aspect-[4/3] object-cover"
                 />
@@ -139,7 +139,7 @@ export default function AboutPage() {
             <div className="lg:col-span-4">
               <div className="rounded-md overflow-hidden border border-outline-variant! bg-surface-container-low">
                 <img
-                  src="/images/owner-image.jpg"
+                  src="/images/owner-image.png"
                   alt="Illustrated placeholder portrait for O.E.C.'s founder"
                   className="w-full aspect-[3/4] object-cover"
                 />

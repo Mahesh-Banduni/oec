@@ -202,7 +202,7 @@ export default function HomePage() {
                 Founded by Christian Kamili Byashara
               </p>
               <p className="para-text-2">
-                Founded in 2007 in Bukavu by Mr. Christian Kamili Byashara, O.E.C. (Congo Mineral Exportation and Trading) specializes in sourcing, verifying, and exporting gold and strategic minerals from across the Democratic Republic of the Congo.
+                Established in 2007 in Bukavu, O.E.C. (Congo Mineral Exportation and Trading) specializes in sourcing, verifying, and exporting gold and strategic minerals from across the Democratic Republic of the Congo.
               </p>
               <p className="para-text-2">
                 Beginning in the Luhihi mining area and the village of Rambo in Kalonge before expanding to Kamituga in 2010, our enterprise connects Congolese mineral suppliers with qualified international buyers across Uganda, Burundi, Nigeria, Canada, Algeria, and global markets.
@@ -217,7 +217,7 @@ export default function HomePage() {
             <div className="lg:col-span-6">
               <div className="rounded-md overflow-hidden border border-outline-variant!">
                 <img
-                  src="/images/about-image.jpg"
+                  src="/images/about-image.png"
                   alt="Business team reviewing documents in a meeting"
                   className="w-full aspect-[4/3] object-cover"
                 />
