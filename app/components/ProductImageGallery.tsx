@@ -10,9 +10,8 @@ type ProductImageGalleryProps = {
 export default function ProductImageGallery({ images, alt }: ProductImageGalleryProps) {
   const [selectedIndex, setSelectedIndex] = useState(0);
   const [isOpen, setIsOpen] = useState(false);
-  const secondaryImages = images.slice(1);
-  const visibleImages = secondaryImages.slice(0, 3);
-  const remainingCount = secondaryImages.length - visibleImages.length;
+  const visibleImages = images.slice(0, 3);
+  const remainingCount = images.length - visibleImages.length;
   const activeImage = images[selectedIndex];
 
   useEffect(() => {
@@ -67,7 +66,7 @@ export default function ProductImageGallery({ images, alt }: ProductImageGallery
         {visibleImages.length > 0 && (
           <div className="grid grid-cols-3 gap-scale-sm-4">
             {visibleImages.map((image, index) => {
-              const imageIndex = index + 1;
+              const imageIndex = index;
               const isOverflowTile = remainingCount > 0 && index === visibleImages.length - 1;
 
               return (

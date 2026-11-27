@@ -94,10 +94,10 @@ export default function ProductsPage() {
                   <span className="kicker tabular-nums mb-scale-sm-2">{p.kicker}</span>
                   <h2 className="text-deep-navy! text-[22px]! leading-[30px]!">{p.title}</h2>
                   <p className="para-text-3 mt-scale-sm-2 flex-1">{p.body}</p>
-                  <footer className="mt-scale-sm-5 pt-scale-sm-4 border-t border-outline-variant!">
-                    <Link href={p.href} className="flex w-full items-center justify-between rounded-[6px] bg-primary px-scale-sm-4 py-scale-sm-3 font-label font-semibold text-[14px] leading-[20px] text-on-primary transition-colors duration-150 hover:bg-primary-container">
-                      {p.ctaLabel ?? "View Details & Quote"}
-                      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                  <footer className="mt-scale-sm-2">
+                    <Link href={p.href} className="group flex w-full cursor-pointer items-center justify-start gap-scale-sm-2 rounded-[4px] border-0! bg-surface px-scale-sm-0 py-scale-sm-4 font-label font-semibold text-[12px] leading-[16px] uppercase tracking-[1px] text-primary transition-colors duration-150 hover:border-0! hover:text-accent-text focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                      {p.ctaLabel ?? "View Details"}
+                      <svg className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                         <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                       </svg>
                     </Link>
