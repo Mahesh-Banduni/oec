@@ -198,6 +198,9 @@ export default function HomePage() {
             <div className="lg:col-span-6 flex flex-col gap-scale-sm-5">
               <span className="kicker">About O.E.C.</span>
               <h2 className="text-balance">Your Partner in Mineral Trading.</h2>
+              <p className="font-headline font-semibold text-[22px] leading-[30px] text-deep-navy">
+                Founded by Christian Kamili Byashara
+              </p>
               <p className="para-text-2">
                 Founded in 2007 in Bukavu by Mr. Christian Kamili Byashara, O.E.C. (Congo Mineral Exportation and Trading) specializes in sourcing, verifying, and exporting gold and strategic minerals from across the Democratic Republic of the Congo.
               </p>

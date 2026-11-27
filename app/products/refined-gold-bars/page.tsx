@@ -15,19 +15,19 @@ const specs = [
 const relatedProducts = [
   {
     href: "/products/raw-gold-bars",
-    img: "/images/raw-gold-bar-image.jpg",
+    img: "/images/raw-gold-bar-image1.jpg",
     title: "Raw Gold Bars",
     sub: "Unrefined DRC gold bullion",
   },
   {
     href: "/products/gold-dust-powder",
-    img: "/images/gold-dust-powder-image.jpg",
+    img: "/images/gold-dust-powder-image1.jpg",
     title: "Gold Dust & Powder",
     sub: "Alluvial gold for refineries",
   },
   {
     href: "/products/coltan",
-    img: "/images/coltan-image.jpg",
+    img: "/images/coltan-image1.jpg",
     title: "Coltan Ore",
     sub: "Strategic industrial mineral",
   },
@@ -217,7 +217,7 @@ export default function RefinedGoldBarsPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-scale-sm-6">
               {relatedProducts.map((p) => (
                 <Link key={p.href} href={p.href} className="bg-surface border border-outline-variant! rounded-md p-scale-sm-5 flex items-center gap-scale-sm-4 hover:border-accent! transition-colors">
-                  <img src={p.img} alt={p.title} className="w-20 h-20 rounded object-cover shrink-0" />
+                  <img src={p.img} alt={p.title} className="w-scale-lg-20 h-scale-lg-20 rounded object-cover shrink-0" />
                   <div>
                     <h3 className="font-headline font-semibold text-[20px]! leading-[28px]! text-primary">{p.title}</h3>
                     <p className="para-text-4 text-on-surface-variant">{p.sub}</p>

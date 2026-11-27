@@ -166,12 +166,12 @@ export default function ColtanPage() {
             <h2 className="h3 text-primary">Related Mineral Products</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-scale-sm-6">
               {[
-                { href: "/products/black-stone", img: "/images/black-stone-image.jpg", title: "Black Stone", sub: "Congolese mineral resource" },
-                { href: "/products/refined-gold-bars", img: "/images/refined-gold-bar-image.jpg", title: "Refined Gold Bars", sub: "995, 999, 999.9 purities" },
-                { href: "/products/raw-gold-bars", img: "/images/raw-gold-bar-image.jpg", title: "Raw Gold Bars", sub: "Unrefined DRC gold bullion" },
+                { href: "/products/black-stone", img: "/images/black-stone-image1.jpg", title: "Black Stone", sub: "Congolese mineral resource" },
+                { href: "/products/refined-gold-bars", img: "/images/refined-gold-bar-image1.jpg", title: "Refined Gold Bars", sub: "995, 999, 999.9 purities" },
+                { href: "/products/raw-gold-bars", img: "/images/raw-gold-bar-image1.jpg", title: "Raw Gold Bars", sub: "Unrefined DRC gold bullion" },
               ].map((p) => (
                 <Link key={p.href} href={p.href} className="bg-surface border border-outline-variant! rounded-md p-scale-sm-5 flex items-center gap-scale-sm-4 hover:border-accent! transition-colors">
-                  <img src={p.img} alt={p.title} className="w-20 h-20 rounded object-cover shrink-0" />
+                  <img src={p.img} alt={p.title} className="w-scale-lg-20 h-scale-lg-20 rounded object-cover shrink-0" />
                   <div>
                     <h3 className="font-headline font-semibold text-[20px]! leading-[28px]! text-primary">{p.title}</h3>
                     <p className="para-text-4 text-on-surface-variant">{p.sub}</p>

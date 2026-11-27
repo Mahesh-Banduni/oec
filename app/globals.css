@@ -84,11 +84,11 @@
   --color-blue-bright: var(--blue-bright);
   --color-blue-deep: var(--blue-deep);
   --color-line: var(--line);
-  --font-display: var(--font-playfair);
-  --font-headline: var(--font-playfair);
-  --font-title: var(--font-inter);
-  --font-body: var(--font-inter);
-  --font-label: var(--font-inter);
+  --font-display: var(--font-plus-jakarta-sans);
+  --font-headline: var(--font-plus-jakarta-sans);
+  --font-title: var(--font-dm-sans);
+  --font-body: var(--font-dm-sans);
+  --font-label: var(--font-dm-sans);
   --color-hero: var(--hero);
 }
 
