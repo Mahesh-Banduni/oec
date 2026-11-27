@@ -50,8 +50,8 @@ export default function TradeOperationsPage() {
         {/* ── Hero ── */}
         <section className="relative bg-primary text-on-primary py-scale-lg-20 lg:py-scale-lg-28 border-b border-primary-container! overflow-hidden">
           <img
-            src="/images/t&o-hero-image.jpg"
-            alt="Industrial processing facility supporting export operations"
+            src="/images/oec-drc-gold-mineral-trade-export-operations-hero.jpg"
+            alt="O.E.C. DRC gold and mineral trade export operations"
             className="absolute inset-0 w-full h-full object-cover opacity-20"
           />
           <div className="relative max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 flex flex-col gap-scale-sm-4 max-w-3xl">
@@ -71,8 +71,8 @@ export default function TradeOperationsPage() {
             <div className="lg:col-span-6">
               <div className="rounded-md overflow-hidden border border-outline-variant!">
                 <img
-                  src="/images/industrial-equipment.png"
-                  alt="Industrial processing equipment"
+                  src="/images/oec-drc-mineral-processing-industrial-equipment.png"
+                  alt="O.E.C. industrial equipment for DRC mineral sourcing and processing"
                   className="w-full aspect-[4/3] object-cover"
                 />
               </div>
@@ -116,8 +116,8 @@ export default function TradeOperationsPage() {
             <div className="lg:col-span-6">
               <div className="rounded-md overflow-hidden border border-outline-variant!">
                 <img
-                  src="/images/regional-office-image.png"
-                  alt="O.E.C. Central and East Africa Trade Corridor"
+                  src="/images/oec-drc-east-africa-mineral-trade-corridor.png"
+                  alt="O.E.C. Central and East Africa mineral trade corridor"
                   className="w-full aspect-video object-cover"
                 />
               </div>
@@ -149,8 +149,8 @@ export default function TradeOperationsPage() {
           <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-center">
             <div className="lg:col-span-6">
               <img
-                src="/images/mineral-processing.png"
-                alt="Industrial processing equipment in a refinery"
+                src="/images/oec-drc-mineral-processing-equipment.png"
+                alt="O.E.C. mineral processing equipment supporting compliant export"
                 className="w-full aspect-video object-cover rounded-md border border-outline-variant!"
               />
             </div>

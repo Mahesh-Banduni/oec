@@ -119,7 +119,7 @@ export default function FAQPage() {
             className="absolute inset-0 opacity-20 bg-cover bg-center"
             style={{
               backgroundImage:
-                "url('/images/trade-team.jpg",
+                "url('/images/oec-global-mineral-trading-partnership-team.png",
             }}
           />
           <div className="relative section-container flex flex-col gap-scale-sm-4 max-w-3xl">

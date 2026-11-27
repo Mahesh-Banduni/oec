@@ -15,7 +15,7 @@ const PRODUCTS = [
     title: "Refined Gold Bars",
     body: "Refined gold bullion bars available in 1 kg, 12.5 kg, and 100 kg sizes for international wholesale buyers.",
     href: "/products/refined-gold-bars",
-    img: "/images/refined-gold-bar-image1.jpg",
+    img: "/images/oec-drc-refined-gold-bullion-bar-1.jpg",
     alt: "Refined Gold Bars",
   },
   {
@@ -23,7 +23,7 @@ const PRODUCTS = [
     title: "Raw Gold",
     body: "Raw gold bars sourced from DRC mining regions including Luhihi and Kamituga, verified using gold-testing equipment.",
     href: "/products/raw-gold-bars",
-    img: "/images/raw-gold-bar-image1.jpg",
+    img: "/images/oec-drc-raw-gold-bullion-bar-1.jpg",
     alt: "Raw Gold Bars",
   },
   {
@@ -31,7 +31,7 @@ const PRODUCTS = [
     title: "Gold Dust / Powder",
     body: "Natural gold dust and powder prepared for assay testing and wholesale export coordination above 200 kg.",
     href: "/products/gold-dust-powder",
-    img: "/images/gold-dust-powder-image1.jpg",
+    img: "/images/oec-drc-gold-dust-powder-1.jpg",
     alt: "Gold Dust and Powder",
   },
   {
@@ -39,7 +39,7 @@ const PRODUCTS = [
     title: "Coltan",
     body: "Congolese coltan mineral ore procured from verified regional hubs with full export documentation.",
     href: "/products/coltan",
-    img: "/images/coltan-image1.jpg",
+    img: "/images/oec-congo-coltan-mineral-ore-1.jpg",
     alt: "Coltan Ore",
   },
   {
@@ -47,7 +47,7 @@ const PRODUCTS = [
     title: "Black Stone",
     body: "Black stone mineral specimens sourced across our DRC operational network for industrial buyers.",
     href: "/products/black-stone",
-    img: "/images/black-stone-image1.jpg",
+    img: "/images/oec-congo-black-stone-mineral-specimen-1.jpg",
     alt: "Black Stone Mineral",
   },
   {
@@ -55,7 +55,7 @@ const PRODUCTS = [
     title: "Other Minerals",
     body: "Additional Congolese mineral resources available upon commercial enquiry and specification verification.",
     href: "/contact",
-    img: "/images/mineral-processing.png",
+    img: "/images/oec-drc-mineral-processing-equipment.png",
     alt: "Other Mineral Resources",
     ctaLabel: "Enquire for Availability",
   },

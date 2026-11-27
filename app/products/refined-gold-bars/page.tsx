@@ -15,29 +15,29 @@ const specs = [
 const relatedProducts = [
   {
     href: "/products/raw-gold-bars",
-    img: "/images/raw-gold-bar-image1.jpg",
+    img: "/images/oec-drc-raw-gold-bullion-bar-1.jpg",
     title: "Raw Gold Bars",
     sub: "Unrefined DRC gold bullion",
   },
   {
     href: "/products/gold-dust-powder",
-    img: "/images/gold-dust-powder-image1.jpg",
+    img: "/images/oec-drc-gold-dust-powder-1.jpg",
     title: "Gold Dust & Powder",
     sub: "Alluvial gold for refineries",
   },
   {
     href: "/products/coltan",
-    img: "/images/coltan-image1.jpg",
+    img: "/images/oec-congo-coltan-mineral-ore-1.jpg",
     title: "Coltan Ore",
     sub: "Strategic industrial mineral",
   },
 ];
 
-const heroImg = "/images/refined-gold-bar-image1.jpg";
+const heroImg = "/images/oec-drc-refined-gold-bullion-bar-1.jpg";
 const galleryImgs = [
   heroImg,
-  "/images/refined-gold-bar-image2.png",
-  "/images/refined-gold-bar-image3.png",
+  "/images/oec-drc-refined-gold-bullion-bar-2.png",
+  "/images/oec-drc-refined-gold-bullion-bar-3.png",
 ];
 
 export default function RefinedGoldBarsPage() {
@@ -62,7 +62,7 @@ export default function RefinedGoldBarsPage() {
             {/* Images */}
             <div className="lg:col-span-6 flex flex-col gap-scale-sm-4">
               <div className="rounded-md overflow-hidden border border-outline-variant! bg-surface-container">
-                <img src={selectedImage} alt="Refined Gold Bars" className="w-full aspect-[4/3] object-cover" />
+                <img src={selectedImage} alt="O.E.C. refined DRC gold bullion bars for wholesale export" className="w-full aspect-[4/3] object-cover" />
               </div>
               <div className="grid grid-cols-3 gap-scale-sm-4">
                 {galleryImgs.map((img, i) => (
@@ -74,7 +74,7 @@ export default function RefinedGoldBarsPage() {
                     aria-pressed={selectedImage === img}
                     className={`rounded overflow-hidden border cursor-pointer transition-colors ${selectedImage === img ? "border-2 border-accent!" : "border-outline-variant!"}`}
                   >
-                    <img src={img} alt={`Gallery ${i + 1}`} className="w-full aspect-[4/3] object-cover" />
+                    <img src={img} alt={`O.E.C. refined DRC gold bullion bar gallery view ${i + 1}`} className="w-full aspect-[4/3] object-cover" />
                   </button>
                 ))}
               </div>
@@ -130,8 +130,8 @@ export default function RefinedGoldBarsPage() {
             </div>
             <div className="lg:col-span-5">
               <img
-                src="/images/lab-test-image.jpg"
-                alt="Gold testing equipment"
+                src="/images/oec-gold-purity-testing-laboratory-equipment.jpg"
+                alt="O.E.C. gold purity testing laboratory equipment"
                 className="w-full aspect-video object-cover rounded-md border border-outline-variant!"
               />
             </div>
@@ -217,7 +217,7 @@ export default function RefinedGoldBarsPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-scale-sm-6">
               {relatedProducts.map((p) => (
                 <Link key={p.href} href={p.href} className="bg-surface border border-outline-variant! rounded-md p-scale-sm-5 flex items-center gap-scale-sm-4 hover:border-accent! transition-colors">
-                  <img src={p.img} alt={p.title} className="w-scale-lg-20 h-scale-lg-20 rounded object-cover shrink-0" />
+                  <img src={p.img} alt={`O.E.C. ${p.title} mineral product`} className="w-scale-lg-20 h-scale-lg-20 rounded object-cover shrink-0" />
                   <div>
                     <h3 className="font-headline font-semibold text-[20px]! leading-[28px]! text-primary">{p.title}</h3>
                     <p className="para-text-4 text-on-surface-variant">{p.sub}</p>

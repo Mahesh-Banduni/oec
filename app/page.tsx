@@ -15,40 +15,40 @@ const PRODUCTS = [
     title: "Refined Gold Bars",
     body: "Available in 1 kg, 12.5 kg, and 100 kg bar weights, subject to formal assay verification.",
     href: "/products/refined-gold-bars",
-    img: "/images/refined-gold-bar-image1.jpg",
-    alt: "Refined Gold Bars",
+    img: "/images/oec-drc-refined-gold-bullion-bar-1.jpg",
+    alt: "O.E.C. refined DRC gold bullion bars",
   },
   {
     kicker: "DRC Sourced",
     title: "Raw Gold Bars",
     body: "Unrefined gold bars sourced from our DRC mining hubs and tested prior to export.",
     href: "/products/raw-gold-bars",
-    img: "/images/raw-gold-bar-image1.jpg",
-    alt: "Raw Gold Bars",
+    img: "/images/oec-drc-raw-gold-bullion-bar-1.jpg",
+    alt: "O.E.C. raw gold bars sourced in the DRC",
   },
   {
     kicker: "Alluvial & Assay Tested",
     title: "Gold Powder & Dust",
     body: "Granular gold dust and powder prepared for international refineries and wholesale buyers.",
     href: "/products/gold-dust-powder",
-    img: "/images/gold-dust-powder-image1.jpg",
-    alt: "Gold Powder and Gold Dust",
+    img: "/images/oec-drc-gold-dust-powder-1.jpg",
+    alt: "O.E.C. Congolese gold dust and gold powder",
   },
   {
     kicker: "Strategic Mineral",
     title: "Coltan",
     body: "Industrial coltan ore sourced across Eastern DRC for verified global industrial supply chains.",
     href: "/products/coltan",
-    img: "/images/coltan-image1.jpg",
-    alt: "Coltan Mineral Ore",
+    img: "/images/oec-congo-coltan-mineral-ore-1.jpg",
+    alt: "O.E.C. coltan mineral ore from the DRC",
   },
   {
     kicker: "Mineral Resources",
     title: "Black Stone & Other Minerals",
     body: "Black stone and complementary Congolese mineral resources coordinated for qualified export.",
     href: "/products/black-stone",
-    img: "/images/black-stone-image1.jpg",
-    alt: "Black Stone and Other Minerals",
+    img: "/images/oec-congo-black-stone-mineral-specimen-1.jpg",
+    alt: "O.E.C. Congolese black stone mineral specimen",
   },
 ];
 
@@ -143,8 +143,8 @@ export default function HomePage() {
         {/* ── Hero ── */}
         <section data-hero className="relative bg-primary text-on-primary overflow-hidden">
           <img
-            src="/images/home-hero-image.jpg"
-            alt="Refined gold bullion bars in international vault"
+            src="/images/oec-drc-refined-gold-bullion-export-hero.jpg"
+            alt="O.E.C. refined DRC gold bullion prepared for international export"
             className="absolute inset-0 w-full h-full object-cover opacity-35"
           />
           <div className="relative max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 pb-scale-lg-24 lg:pb-scale-lg-40 pt-scale-lg-40 sm:pt-scale-lg-50 lg:pt-scale-lg-60 grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-center">
@@ -217,8 +217,8 @@ export default function HomePage() {
             <div className="lg:col-span-6">
               <div className="rounded-md overflow-hidden border border-outline-variant!">
                 <img
-                  src="/images/about-image.png"
-                  alt="Business team reviewing documents in a meeting"
+                  src="/images/oec-congo-mineral-trading-business-team-meeting.png"
+                  alt="O.E.C. mineral trading team reviewing export documents"
                   className="w-full aspect-[4/3] object-cover"
                 />
               </div>
@@ -322,8 +322,8 @@ export default function HomePage() {
             <div className="lg:col-span-7">
               <div className="rounded-md overflow-hidden border border-accent/30!">
                 <img
-                  src="/images/regional-office-image.png"
-                  alt="Map of O.E.C. DRC and East African trade corridors"
+                  src="/images/oec-drc-east-africa-mineral-trade-corridor.png"
+                  alt="O.E.C. mineral trade corridor across the DRC and East Africa"
                   className="w-full aspect-video object-cover"
                 />
               </div>

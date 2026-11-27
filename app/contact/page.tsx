@@ -15,8 +15,8 @@ export default function ContactPage() {
         {/* ── Hero ── */}
         <section className="relative bg-primary text-on-primary py-scale-lg-20 lg:py-scale-lg-28 border-b border-primary-container! overflow-hidden">
           <img
-            src="/images/office-image.jpg"
-            alt=""
+            src="/images/oec-kampala-international-trade-office.jpg"
+            alt="O.E.C. international mineral trading office in Kampala, Uganda"
             className="absolute inset-0 w-full h-full object-cover opacity-15"
           />
           <div className="relative max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 flex flex-col gap-scale-sm-4 max-w-3xl">
@@ -37,8 +37,8 @@ export default function ContactPage() {
             <div className="lg:col-span-5 flex flex-col gap-scale-sm-6">
               <div className="rounded-md overflow-hidden border border-outline-variant!">
                 <img
-                  src="/images/office-floor-image.png"
-                  alt="Business meeting in an office"
+                  src="/images/oec-kampala-office-business-meeting-floor.png"
+                  alt="O.E.C. team meeting international mineral buyers in Kampala"
                   className="w-full aspect-[4/3] object-cover"
                 />
               </div>
@@ -167,8 +167,8 @@ export default function ContactPage() {
             </div>
             <div className="rounded-md overflow-hidden border border-outline-variant!">
               <img
-                src="/images/regional-office-image.png"
-                alt="O.E.C. Kampala and DRC regional map"
+                src="/images/oec-drc-east-africa-mineral-trade-corridor.png"
+                alt="O.E.C. regional mineral trade map for Kampala and the DRC"
                 className="w-full h-80 object-cover"
               />
             </div>

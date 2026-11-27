@@ -11,14 +11,14 @@ const specs = [
   { label: "Export & Delivery", value: "Coordinated to buyer's designated destination" },
 ];
 
-const heroImg = "/images/black-stone-image1.jpg";
+const heroImg = "/images/oec-congo-black-stone-mineral-specimen-1.jpg";
 const logisticsImg =
-  "/images/export-document.png";
+  "/images/oec-congo-mineral-export-documentation.png";
 
 export default function BlackStonePage() {
   const [submitted, setSubmitted] = useState(false);
   const [selectedImage, setSelectedImage] = useState(heroImg);
-  const galleryImgs = [heroImg, "/images/black-stone-image2.jpg", "/images/black-stone-image3.jpg"];
+  const galleryImgs = [heroImg, "/images/oec-congo-black-stone-mineral-specimen-2.jpg", "/images/oec-congo-black-stone-mineral-specimen-3.jpg"];
   return (
     <div className="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
       <Navbar />
@@ -37,7 +37,7 @@ export default function BlackStonePage() {
           <div className="section-container grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-start">
             <div className="lg:col-span-6 flex flex-col gap-scale-sm-4">
               <div className="rounded-md overflow-hidden border border-outline-variant! bg-surface-container">
-                <img src={selectedImage} alt="Black Stone Mineral Specimens" className="w-full aspect-[4/3] object-cover" />
+                <img src={selectedImage} alt="O.E.C. black stone mineral specimens from the DRC" className="w-full aspect-[4/3] object-cover" />
               </div>
               <div className="grid grid-cols-3 gap-scale-sm-4">
                 {galleryImgs.map((img, i) => (
@@ -49,7 +49,7 @@ export default function BlackStonePage() {
                     aria-pressed={selectedImage === img}
                     className={`rounded overflow-hidden border cursor-pointer transition-colors ${selectedImage === img ? "border-2 border-accent!" : "border-outline-variant!"}`}
                   >
-                    <img src={img} alt={`Gallery ${i + 1}`} className="w-full aspect-[4/3] object-cover" />
+                    <img src={img} alt={`O.E.C. Congolese black stone mineral gallery view ${i + 1}`} className="w-full aspect-[4/3] object-cover" />
                   </button>
                 ))}
               </div>
@@ -101,7 +101,7 @@ export default function BlackStonePage() {
               </p>
             </div>
             <div className="lg:col-span-5">
-              <img src={logisticsImg} alt="International export logistics" className="w-full aspect-video object-cover rounded-md border border-outline-variant!" />
+              <img src={logisticsImg} alt="O.E.C. Congolese mineral export documentation and logistics" className="w-full aspect-video object-cover rounded-md border border-outline-variant!" />
             </div>
           </div>
         </section>
@@ -166,12 +166,12 @@ export default function BlackStonePage() {
             <h2 className="h3 text-primary">Related Mineral Products</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-scale-sm-6">
               {[
-                { href: "/products/coltan", img: "/images/coltan-image1.jpg", title: "Coltan Ore", sub: "Strategic industrial mineral" },
-                { href: "/products/refined-gold-bars", img: "/images/refined-gold-bar-image1.jpg", title: "Refined Gold Bars", sub: "995, 999, 999.9 purities" },
-                { href: "/products/raw-gold-bars", img: "/images/raw-gold-bar-image1.jpg", title: "Raw Gold Bars", sub: "Unrefined DRC gold bullion" },
+                { href: "/products/coltan", img: "/images/oec-congo-coltan-mineral-ore-1.jpg", title: "Coltan Ore", sub: "Strategic industrial mineral" },
+                { href: "/products/refined-gold-bars", img: "/images/oec-drc-refined-gold-bullion-bar-1.jpg", title: "Refined Gold Bars", sub: "995, 999, 999.9 purities" },
+                { href: "/products/raw-gold-bars", img: "/images/oec-drc-raw-gold-bullion-bar-1.jpg", title: "Raw Gold Bars", sub: "Unrefined DRC gold bullion" },
               ].map((p) => (
                 <Link key={p.href} href={p.href} className="bg-surface border border-outline-variant! rounded-md p-scale-sm-5 flex items-center gap-scale-sm-4 hover:border-accent! transition-colors">
-                  <img src={p.img} alt={p.title} className="w-scale-lg-20 h-scale-lg-20 rounded object-cover shrink-0" />
+                  <img src={p.img} alt={`O.E.C. ${p.title} mineral product`} className="w-scale-lg-20 h-scale-lg-20 rounded object-cover shrink-0" />
                   <div>
                     <h3 className="font-headline font-semibold text-[20px]! leading-[28px]! text-primary">{p.title}</h3>
                     <p className="para-text-4 text-on-surface-variant">{p.sub}</p>

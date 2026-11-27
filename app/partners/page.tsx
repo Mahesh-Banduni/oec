@@ -65,8 +65,8 @@ export default function PartnersPage() {
         {/* Hero */}
         <section className="relative bg-primary text-on-primary py-scale-lg-20 lg:py-scale-lg-28 border-b border-primary-container! overflow-hidden">
           <img
-            src="/images/partner-hero-image.jpg"
-            alt="International commodities executives meeting"
+            src="/images/oec-global-mineral-trading-partnership-executives.jpg"
+            alt="O.E.C. international mineral trading and commodities executives meeting"
             className="absolute inset-0 w-full h-full object-cover opacity-30"
           />
           <div className="relative section-container flex flex-col gap-scale-sm-4 max-w-3xl">
@@ -85,8 +85,8 @@ export default function PartnersPage() {
             <div className="lg:col-span-6">
               <div className="rounded-md overflow-hidden border border-outline-variant!">
                 <img
-                  src="/images/partner-team-image.png"
-                  alt="Business team collaborating in an office"
+                  src="/images/oec-global-mineral-trading-partnership-team.png"
+                  alt="O.E.C. partnership team collaborating on global mineral trade"
                   className="w-full aspect-[4/3] object-cover"
                 />
               </div>

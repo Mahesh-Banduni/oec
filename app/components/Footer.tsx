@@ -9,8 +9,8 @@ export default function Footer() {
           <Link href="/" className="flex items-center gap-scale-sm-3 shrink-0">
           <div className={`w-scale-lg-24 h-scale-lg-24 flex items-center justify-center`}>
             <img
-              src="/images/logo.png"
-              alt="O.E.C Logo"
+              src="/images/oec-congo-mineral-exportation-trading-logo.png"
+              alt="O.E.C. Congo Mineral Exportation and Trading logo"
               className={[
                 "w-full h-full object-contain transition-[filter] duration-300 ease-out",
               ].join(" ")}
