@@ -248,20 +248,20 @@ export default function HomePage() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-scale-sm-6 items-stretch">
               {PRODUCTS.map((p) => (
                 <article key={p.href} className="card-action group">
-                  <div className="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
-                    <img src={p.img} alt={p.alt} className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]" />
+                  <div className="relative aspect-[4/3] w-full shrink-0 overflow-hidden bg-surface-container">
+                    <img src={p.img} alt={p.alt} className="block w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]" />
                     <span className="absolute left-scale-sm-4 top-scale-sm-4 rounded-full bg-surface/95 px-scale-sm-3 py-scale-sm-1 font-label text-[11px] leading-[16px] font-semibold uppercase tracking-[0.5px] text-primary shadow-sm">
                       Verified Supply
                     </span>
                   </div>
-                  <div className="p-scale-sm-5 lg:p-scale-sm-6 flex flex-col flex-1">
+                  <div className="flex flex-1 flex-col p-scale-sm-5 lg:p-scale-sm-6">
                     <span className="kicker tabular-nums mb-scale-sm-2">{p.kicker}</span>
                     <h3 className="text-deep-navy! text-[22px]! leading-[30px]!">{p.title}</h3>
                     <p className="para-text-3 mt-scale-sm-2 flex-1">{p.body}</p>
-                    <footer className="mt-scale-sm-2">
-                      <Link href={p.href} className="group flex w-full items-center justify-start gap-scale-sm-2 rounded-[4px] border-0! bg-surface px-scale-sm-0 py-scale-sm-4 font-label font-semibold text-[12px] leading-[16px] uppercase tracking-[1px] text-primary transition-colors duration-150 hover:border-0! hover:text-accent-text">
+                    <footer className="mt-scale-sm-4 border-t border-outline-variant pt-scale-sm-3">
+                      <Link href={p.href} className="group/link inline-flex min-h-10 items-center justify-start gap-scale-sm-2 font-label font-semibold text-[12px] leading-[16px] uppercase tracking-[1px] text-primary transition-colors duration-150 hover:text-accent-text focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
                         View Details
-                        <svg className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                        <svg className="w-4 h-4 transition-transform duration-200 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                           <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                         </svg>
                       </Link>
@@ -289,18 +289,20 @@ export default function HomePage() {
 
         {/* ── Why OEC ── */}
         <section className="bg-surface py-scale-lg-20 lg:py-scale-lg-24">
-          <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 flex flex-col gap-scale-md-12">
+          <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 flex flex-col gap-scale-md-10">
             <div className="max-w-2xl flex flex-col gap-scale-sm-2">
               <span className="kicker">Our Capabilities</span>
               <h2>Why Partner With O.E.C.</h2>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-scale-sm-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 items-stretch gap-scale-sm-5 lg:gap-scale-sm-6">
               {CAPABILITIES.map((c) => (
-                <div key={c.title} className="card-flat p-scale-sm-6 flex flex-col gap-scale-sm-3">
-                  {c.icon}
+                <article key={c.title} className="card-action h-full min-h-[220px] border-t-2 border-t-accent! p-scale-sm-6 flex flex-col items-start gap-scale-sm-3">
+                  <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-accent/10 text-accent-text" aria-hidden="true">
+                    {c.icon}
+                  </div>
                   <h3 className="font-title! font-semibold text-[16px]! leading-[24px]! text-deep-navy!">{c.title}</h3>
-                  <p className="para-text-3">{c.body}</p>
-                </div>
+                  <p className="para-text-3 flex-1">{c.body}</p>
+                </article>
               ))}
             </div>
           </div>

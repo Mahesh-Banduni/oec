@@ -2,6 +2,15 @@ import type { Metadata } from "next";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import Link from "next/link";
+import {
+  TargetIcon,
+  EyeIcon,
+  ShieldIcon,
+  CalendarIcon,
+  MapPinIcon,
+  TrendingUpIcon,
+  GlobeIcon,
+} from "../components/icons";
 
 export const metadata: Metadata = {
   title: "About Us | O.E.C. – Congo Mineral Exportation and Trading",
@@ -12,21 +21,25 @@ export const metadata: Metadata = {
 const TIMELINE = [
   {
     year: "2007",
+    Icon: CalendarIcon,
     title: "Founded in Bukavu",
     body: "O.E.C. was established in Bukavu, DRC by Mr. Christian Kamili Byashara.",
   },
   {
     year: "Initial Operations",
+    Icon: MapPinIcon,
     title: "Luhihi & Kalonge",
     body: "Operations commenced in the Luhihi mining area and the village of Rambo in Kalonge.",
   },
   {
     year: "2010",
+    Icon: TrendingUpIcon,
     title: "Expansion to Kamituga",
     body: "Expanded operations to Kamituga and built commercial ties with UNELOR and industry players.",
   },
   {
     year: "Regional Network",
+    Icon: GlobeIcon,
     title: "DRC & International Reach",
     body: "Active presence in Lubumbashi and Kolwezi alongside our Kampala international office.",
   },
@@ -121,13 +134,21 @@ export default function AboutPage() {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-scale-sm-6">
               {TIMELINE.map((item) => (
-                <div key={item.title} className="bg-surface border border-outline-variant! rounded-md p-scale-sm-6 flex flex-col gap-scale-sm-3">
-                  <span className="font-headline font-semibold text-[28px] leading-[36px] text-accent-text tabular-nums">
-                    {item.year}
-                  </span>
+                <article
+                  key={item.title}
+                  className="h-full min-h-[210px] bg-surface border border-outline-variant! border-t-2 border-t-accent! rounded-md p-scale-sm-6 flex flex-col gap-scale-sm-3 shadow-sm"
+                >
+                  <div className="flex min-h-11 items-center justify-between gap-scale-sm-3">
+                    <span className="font-headline font-semibold text-[26px] leading-[32px] text-accent-text tabular-nums">
+                      {item.year}
+                    </span>
+                    <span aria-hidden="true" className="inline-flex size-10 shrink-0 items-center justify-center rounded-full bg-accent/10 text-accent-text">
+                      <item.Icon className="w-5 h-5" />
+                    </span>
+                  </div>
                   <h3 className="font-title! font-semibold text-[16px]! leading-[24px]! text-deep-navy!">{item.title}</h3>
-                  <p className="para-text-3">{item.body}</p>
-                </div>
+                  <p className="para-text-3 max-w-[34ch]">{item.body}</p>
+                </article>
               ))}
             </div>
           </div>
@@ -163,12 +184,17 @@ export default function AboutPage() {
 
         {/* ── Mission / Vision / Values ── */}
         <section className="bg-surface-container-low py-scale-lg-20 border-t border-outline-variant!">
-          <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 grid grid-cols-1 md:grid-cols-3 gap-scale-sm-6">
+          <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 items-stretch gap-scale-sm-5 lg:gap-scale-sm-6">
             {MVV.map((item) => (
-              <article key={item.title} className="card-elevated p-scale-md-8 flex flex-col gap-scale-sm-3">
+              <article key={item.title} className="card-action h-full min-h-[250px] border-t-2 border-t-accent! p-scale-md-8 flex flex-col gap-scale-sm-4">
                 <span className="kicker">{item.num}</span>
-                <h3 className="text-deep-navy!">{item.title}</h3>
-                <p className="para-text-2">{item.body}</p>
+                <div className="flex items-center gap-scale-sm-3">
+                  <span aria-hidden="true" className="inline-flex size-11 shrink-0 items-center justify-center rounded-full bg-accent/10 text-accent-text">
+                    {item.num.includes("01") ? <TargetIcon className="w-5 h-5" /> : item.num.includes("02") ? <EyeIcon className="w-5 h-5" /> : <ShieldIcon className="w-5 h-5" />}
+                  </span>
+                  <h3 className="text-deep-navy!">{item.title}</h3>
+                </div>
+                <p className="para-text-2 flex-1">{item.body}</p>
               </article>
             ))}
           </div>

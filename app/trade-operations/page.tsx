@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import Link from "next/link";
@@ -90,6 +91,37 @@ export default function TradeOperationsPage() {
           </div>
         </section>
 
+        {/* ── People & Sourcing ── */}
+        <section className="bg-surface py-scale-lg-20 border-b border-outline-variant!">
+          <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-center">
+            <div className="lg:col-span-6 flex flex-col gap-scale-sm-5">
+              <span className="kicker">People &amp; Partnerships</span>
+              <h2>People Behind the Mineral Supply Chain</h2>
+              <p className="para-text-2">
+                Mineral sourcing depends on the people who handle materials, review samples, and prepare consignments at each stage. O.E.C. coordinates with suppliers across its DRC hubs and verifies consignments before they move into international trade.
+              </p>
+              <p className="para-text-2">
+                Clear communication and careful coordination help connect local sourcing with documentation, buyer verification, and export logistics.
+              </p>
+            </div>
+            <div className="lg:col-span-6">
+              <figure className="rounded-md overflow-hidden border border-outline-variant!">
+                <div className="relative aspect-[4/3]">
+                  <Image
+                    src="/images/oec-partner-local-suppliers.png"
+                    alt="Workers reviewing mineral samples at a processing facility"
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+                {/* <figcaption className="bg-surface-container-low px-scale-sm-4 py-scale-sm-3 para-text-3">
+                  Mineral handling and sample review at a processing facility.
+                </figcaption> */}
+              </figure>
+            </div>
+          </div>
+        </section>
+
         {/* ── Map & Markets ── */}
         <section className="bg-surface py-scale-lg-20">
           <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-center">
@@ -99,17 +131,17 @@ export default function TradeOperationsPage() {
               <p className="para-text-2">
                 O.E.C. operates across key mining and trading corridors in the Democratic Republic of the Congo, anchored by our international client office in Kampala, Uganda.
               </p>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-scale-sm-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 items-stretch gap-scale-sm-4">
                 {[
                   { label: "DRC Operational Hubs", value: "Bukavu · Kamituga · Lubumbashi · Luhihi · Kolwezi" },
                   { label: "Luhihi Daily Intake", value: "Approx. 7.5 kg gold per day" },
                   { label: "Primary Export Markets", value: "Kampala (Uganda) · Bujumbura (Burundi) · Nigeria" },
                   { label: "Global Buyer Reach", value: "Canada · Algeria · 15+ Wholesale Buyers / Year" },
                 ].map((item) => (
-                  <div key={item.label} className="card-flat p-scale-sm-4">
+                  <article key={item.label} className="card-action h-full min-h-[112px] border-l-2 border-l-accent! p-scale-sm-5 flex flex-col gap-scale-sm-2">
                     <span className="kicker">{item.label}</span>
-                    <p className="font-body font-medium text-[14px] leading-[20px] text-deep-navy mt-scale-sm-1 tabular-nums">{item.value}</p>
-                  </div>
+                    <p className="font-body font-medium text-[14px] leading-[21px] text-deep-navy mt-auto tabular-nums">{item.value}</p>
+                  </article>
                 ))}
               </div>
             </div>
@@ -133,12 +165,20 @@ export default function TradeOperationsPage() {
               <h2>Our Six-Step Trade Process</h2>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-scale-sm-6">
-              {PROCESS.map((step) => (
-                <div key={step.step} className="bg-surface border border-outline-variant! rounded-md p-scale-sm-6 flex flex-col gap-scale-sm-2">
-                  <span className="kicker">{step.step}</span>
+              {PROCESS.map((step, index) => (
+                <article
+                  key={step.step}
+                  className="h-full min-h-[172px] rounded-md border border-outline-variant! border-t-2 border-t-accent! bg-surface p-scale-sm-6 flex flex-col gap-scale-sm-3 shadow-sm"
+                >
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="kicker">{step.step}</span>
+                    <span aria-hidden="true" className="font-headline font-semibold text-[18px] leading-6 text-accent-text/70 tabular-nums">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                  </div>
                   <h3 className="font-title! font-semibold text-[16px]! leading-[24px]! text-deep-navy!">{step.title}</h3>
                   <p className="para-text-3">{step.body}</p>
-                </div>
+                </article>
               ))}
             </div>
           </div>

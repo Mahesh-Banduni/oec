@@ -1,26 +1,40 @@
 "use client";
 import Navbar from "@/app/components/Navbar";
 import Footer from "@/app/components/Footer";
+import {
+  FileCheckIcon,
+  GlobeIcon,
+  HandshakeIcon,
+  MapPinIcon,
+  MessageCircleIcon,
+  ShieldIcon,
+  TargetIcon,
+  TrendingUpIcon,
+} from "@/app/components/icons";
 import { useState } from "react";
 
 const partnershipOpportunities = [
   {
     title: "Wholesale Buyers",
+    Icon: TargetIcon,
     description:
       "Direct gold and mineral supply coordination for international institutional buyers and refineries, typically structured for orders exceeding 200 kg.",
   },
   {
     title: "Mineral Suppliers",
+    Icon: MapPinIcon,
     description:
       "Cooperative procurement across DRC mining areas including Bukavu, Kamituga, Luhihi, Lubumbashi, and Kolwezi.",
   },
   {
     title: "International Trading Partners",
+    Icon: GlobeIcon,
     description:
       "Cross-border commercial representation and trade facilitation across Uganda, Burundi, Nigeria, Canada, Algeria, and global hubs.",
   },
   {
     title: "Strategic Business Collaborators",
+    Icon: ShieldIcon,
     description:
       "Joint commercial initiatives and investment partnerships aligned with our leadership's international business network.",
   },
@@ -29,26 +43,31 @@ const partnershipOpportunities = [
 const processSteps = [
   {
     step: "Step 1",
+    Icon: FileCheckIcon,
     title: "Submit an Enquiry",
     description: "Share your company profile and partnership focus.",
   },
   {
     step: "Step 2",
+    Icon: MessageCircleIcon,
     title: "Initial Communication",
     description: "Direct consultation with our Kampala trade desk.",
   },
   {
     step: "Step 3",
+    Icon: ShieldIcon,
     title: "Business Verification",
     description: "Mutual corporate due diligence and compliance review.",
   },
   {
     step: "Step 4",
+    Icon: TrendingUpIcon,
     title: "Commercial Discussions",
     description: "Alignment on volumes, testing, and delivery terms.",
   },
   {
     step: "Step 5",
+    Icon: HandshakeIcon,
     title: "Agreement & Execution",
     description: "Formal agreement and coordinated export logistics.",
   },
@@ -114,16 +133,19 @@ export default function PartnersPage() {
               <span className="kicker">Collaboration Models</span>
               <h2 className="h2 text-primary">Partnership Opportunities</h2>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-scale-sm-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 items-stretch gap-scale-sm-5 lg:gap-scale-sm-6">
               {partnershipOpportunities.map((item) => (
                 <article
                   key={item.title}
-                  className="bg-surface-container-low border border-outline-variant! rounded-md p-scale-md-8 flex flex-col gap-scale-sm-3"
+                  className="card-action h-full min-h-[250px] border-t-2 border-t-accent! p-scale-md-8 flex flex-col items-start gap-scale-sm-4"
                 >
+                  <span aria-hidden="true" className="inline-flex size-11 shrink-0 items-center justify-center rounded-full bg-accent/10 text-accent-text">
+                    <item.Icon className="w-5 h-5" />
+                  </span>
                   <h3 className="font-headline font-semibold text-[22px]! leading-[30px]! text-primary">
                     {item.title}
                   </h3>
-                  <p className="para-text-2 text-on-surface-variant">{item.description}</p>
+                  <p className="para-text-2 flex-1 text-on-surface-variant">{item.description}</p>
                 </article>
               ))}
             </div>
@@ -133,19 +155,27 @@ export default function PartnersPage() {
         {/* Partnership Process */}
         <section className="bg-surface-container-low py-scale-lg-20 border-y border-outline-variant!">
           <div className="section-container flex flex-col gap-scale-md-10">
-            <h2 className="h2 text-primary">Our Partnership Process</h2>
-            <div className="grid grid-cols-1 md:grid-cols-5 gap-scale-sm-4">
+            <div className="max-w-2xl flex flex-col gap-scale-sm-2">
+              <span className="kicker">From Introduction to Execution</span>
+              <h2 className="h2 text-primary">Our Partnership Process</h2>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 items-stretch gap-scale-sm-5">
               {processSteps.map((s) => (
-                <div
+                <article
                   key={s.step}
-                  className="bg-surface border border-outline-variant! rounded-md p-scale-sm-5 flex flex-col gap-scale-sm-2"
+                  className="card-action h-full min-h-[220px] border-t-2 border-t-accent! p-scale-sm-6 flex flex-col gap-scale-sm-4"
                 >
-                  <span className="kicker">{s.step}</span>
+                  <div className="flex items-center justify-between gap-scale-sm-2">
+                    <span className="kicker">{s.step}</span>
+                    <span aria-hidden="true" className="inline-flex size-10 shrink-0 items-center justify-center rounded-full bg-accent/10 text-accent-text">
+                      <s.Icon className="w-5 h-5" />
+                    </span>
+                  </div>
                   <h3 className="font-title! font-semibold text-[14px]! leading-[20px]! text-primary">
                     {s.title}
                   </h3>
-                  <p className="para-text-4 text-on-surface-variant">{s.description}</p>
-                </div>
+                  <p className="para-text-4 flex-1 text-on-surface-variant">{s.description}</p>
+                </article>
               ))}
             </div>
           </div>
