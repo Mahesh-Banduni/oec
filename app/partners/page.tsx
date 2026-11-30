@@ -86,12 +86,16 @@ export default function PartnersPage() {
           <img
             src="/images/oec-global-mineral-trading-partnership-executives.jpg"
             alt="O.E.C. international mineral trading and commodities executives meeting"
-            className="absolute inset-0 w-full h-full object-cover opacity-30"
+            className="hero-bg-drift absolute inset-0 w-full h-full object-cover opacity-30"
           />
           <div className="relative section-container flex flex-col gap-scale-sm-4 max-w-3xl">
-            <span className="kicker-gold">Global Cooperation</span>
-            <h1 className="h1 text-on-primary!">Building Strong Global Partnerships.</h1>
-            <p className="para-text-1 text-on-primary/85!">
+            <span className="hero-rise kicker-gold" style={{ "--hero-delay": "40ms" } as React.CSSProperties}>
+              Global Cooperation
+            </span>
+            <h1 className="hero-rise h1 text-on-primary!" style={{ "--hero-delay": "110ms" } as React.CSSProperties}>
+              Building Strong Global Partnerships.
+            </h1>
+            <p className="hero-rise para-text-1 text-on-primary/85!" style={{ "--hero-delay": "180ms" } as React.CSSProperties}>
               O.E.C. establishes direct, long-term commercial relationships with international wholesale buyers,
               mineral suppliers, and strategic trading partners.
             </p>
@@ -101,16 +105,16 @@ export default function PartnersPage() {
         {/* Partnership Introduction — Image + Copy */}
         <section className="bg-surface-container-low py-scale-lg-20 border-b border-outline-variant!">
           <div className="section-container grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-center">
-            <div className="lg:col-span-6">
-              <div className="rounded-md overflow-hidden border border-outline-variant!">
+            <div className="reveal-left lg:col-span-6">
+              <div className="group rounded-md overflow-hidden border border-outline-variant!">
                 <img
                   src="/images/oec-global-mineral-trading-partnership-team.png"
                   alt="O.E.C. partnership team collaborating on global mineral trade"
-                  className="w-full aspect-[4/3] object-cover"
+                  className="w-full aspect-[4/3] object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                 />
               </div>
             </div>
-            <div className="lg:col-span-6 flex flex-col gap-scale-sm-5">
+            <div className="reveal-right lg:col-span-6 flex flex-col gap-scale-sm-5">
               <span className="kicker">Direct Trade Relationships</span>
               <h2 className="h2 text-primary">Why Partner With O.E.C.</h2>
               <p className="para-text-2 text-on-surface-variant">

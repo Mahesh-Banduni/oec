@@ -73,14 +73,19 @@ export default function AboutPage() {
           <img
             src="/images/oec-drc-mineral-trading-congo-mining-landscape.jpg"
             alt="O.E.C. mineral trading operations in the eastern DRC mining landscape"
-            className="absolute inset-0 w-full h-full object-cover opacity-30"
+            className="hero-bg-drift absolute inset-0 w-full h-full object-cover opacity-30"
           />
           <div className="relative max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 flex flex-col gap-scale-sm-4 max-w-3xl">
-            <span className="kicker-gold tracking-widest">Corporate Profile</span>
-            <h1 className="font-headline font-bold! text-[28px] leading-[36px] lg:text-[44px] lg:leading-[52px] text-on-primary!">
+            <span className="hero-rise kicker-gold tracking-widest" style={{ "--hero-delay": "40ms" } as React.CSSProperties}>
+              Corporate Profile
+            </span>
+            <h1
+              className="hero-rise font-headline font-bold! text-[28px] leading-[36px] lg:text-[44px] lg:leading-[52px] text-on-primary!"
+              style={{ "--hero-delay": "110ms" } as React.CSSProperties}
+            >
               About O.E.C.
             </h1>
-            <p className="para-text-1 text-on-primary/85!">
+            <p className="hero-rise para-text-1 text-on-primary/85!" style={{ "--hero-delay": "180ms" } as React.CSSProperties}>
               Discover our company, our journey, and our commitment to mineral trading.
             </p>
           </div>
@@ -89,7 +94,7 @@ export default function AboutPage() {
         {/* ── Company Overview ── */}
         <section className="bg-surface py-scale-lg-20">
           <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-center">
-            <div className="lg:col-span-6 flex flex-col gap-scale-sm-5">
+            <div className="reveal-left lg:col-span-6 flex flex-col gap-scale-sm-5">
               <h2>Congolese Mineral Trading &amp; Export Enterprise</h2>
               <p className="para-text-2">
                 O.E.C. (Congo Mineral Exportation and Trading) is a Congolese mineral trading and export enterprise specializing in gold and strategic minerals sourced from mining areas across the Democratic Republic of the Congo (DRC), including coltan, black stone, and other mineral resources.
@@ -113,12 +118,12 @@ export default function AboutPage() {
                 ))}
               </div>
             </div>
-            <div className="lg:col-span-6">
-              <div className="rounded-md overflow-hidden border border-outline-variant!">
+            <div className="reveal-right lg:col-span-6">
+              <div className="group rounded-md overflow-hidden border border-outline-variant!">
                 <img
                   src="/images/oec-congo-mineral-processing-facility.png"
                   alt="O.E.C. Congolese mineral processing and export facility"
-                  className="w-full aspect-[4/3] object-cover"
+                  className="w-full aspect-[4/3] object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                 />
               </div>
             </div>
@@ -136,7 +141,7 @@ export default function AboutPage() {
               {TIMELINE.map((item) => (
                 <article
                   key={item.title}
-                  className="h-full min-h-[210px] bg-surface border border-outline-variant! border-t-2 border-t-accent! rounded-md p-scale-sm-6 flex flex-col gap-scale-sm-3 shadow-sm"
+                  className="card-action h-full min-h-[210px] border-t-2 border-t-accent! p-scale-sm-6 flex flex-col gap-scale-sm-3"
                 >
                   <div className="flex min-h-11 items-center justify-between gap-scale-sm-3">
                     <span className="font-headline font-semibold text-[26px] leading-[32px] text-accent-text tabular-nums">
@@ -157,16 +162,16 @@ export default function AboutPage() {
         {/* ── Founder ── */}
         <section className="bg-surface py-scale-lg-20">
           <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-center">
-            <div className="lg:col-span-4">
-              <div className="rounded-md overflow-hidden border border-outline-variant! bg-surface-container-low">
+            <div className="reveal-left lg:col-span-4">
+              <div className="group rounded-md overflow-hidden border border-outline-variant! bg-surface-container-low">
                 <img
                   src="/images/christian-kamili-byashara-oec-founder.png"
                   alt="Christian Kamili Byashara, founder of O.E.C. Congo Mineral Exportation and Trading"
-                  className="w-full aspect-[3/4] object-cover"
+                  className="w-full aspect-[3/4] object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                 />
               </div>
             </div>
-            <div className="lg:col-span-8 flex flex-col gap-scale-sm-5">
+            <div className="reveal-right lg:col-span-8 flex flex-col gap-scale-sm-5">
               <span className="kicker">Founder &amp; Leadership</span>
               <h2>Christian Kamili Byashara</h2>
               <p className="font-title font-semibold text-[16px] leading-[24px] text-on-surface-variant">

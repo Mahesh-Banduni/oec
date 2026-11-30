@@ -53,14 +53,19 @@ export default function TradeOperationsPage() {
           <img
             src="/images/oec-drc-gold-mineral-trade-export-operations-hero.jpg"
             alt="O.E.C. DRC gold and mineral trade export operations"
-            className="absolute inset-0 w-full h-full object-cover opacity-20"
+            className="hero-bg-drift absolute inset-0 w-full h-full object-cover opacity-20"
           />
           <div className="relative max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 flex flex-col gap-scale-sm-4 max-w-3xl">
-            <span className="kicker-gold tracking-widest">Global Logistics &amp; Sourcing</span>
-            <h1 className="font-headline font-bold! text-[28px] leading-[36px] lg:text-[44px] lg:leading-[52px] text-on-primary!">
+            <span className="hero-rise kicker-gold tracking-widest" style={{ "--hero-delay": "40ms" } as React.CSSProperties}>
+              Global Logistics &amp; Sourcing
+            </span>
+            <h1
+              className="hero-rise font-headline font-bold! text-[28px] leading-[36px] lg:text-[44px] lg:leading-[52px] text-on-primary!"
+              style={{ "--hero-delay": "110ms" } as React.CSSProperties}
+            >
               Connecting African Mineral Resources to Global Markets.
             </h1>
-            <p className="para-text-1 text-on-primary/85!">
+            <p className="hero-rise para-text-1 text-on-primary/85!" style={{ "--hero-delay": "180ms" } as React.CSSProperties}>
               Structured sourcing across five DRC operational hubs, quality verification with dedicated testing equipment, and coordinated international export delivery.
             </p>
           </div>
@@ -69,16 +74,16 @@ export default function TradeOperationsPage() {
         {/* ── Sourcing Visual ── */}
         <section className="bg-surface-container-low py-scale-lg-20 border-b border-outline-variant!">
           <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-center">
-            <div className="lg:col-span-6">
-              <div className="rounded-md overflow-hidden border border-outline-variant!">
+            <div className="reveal-left lg:col-span-6">
+              <div className="group rounded-md overflow-hidden border border-outline-variant!">
                 <img
                   src="/images/oec-drc-mineral-processing-industrial-equipment.png"
                   alt="O.E.C. industrial equipment for DRC mineral sourcing and processing"
-                  className="w-full aspect-[4/3] object-cover"
+                  className="w-full aspect-[4/3] object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                 />
               </div>
             </div>
-            <div className="lg:col-span-6 flex flex-col gap-scale-sm-5">
+            <div className="reveal-right lg:col-span-6 flex flex-col gap-scale-sm-5">
               <span className="kicker">Sourcing &amp; Procurement</span>
               <h2>Direct DRC Procurement Network</h2>
               <p className="para-text-2">
@@ -94,7 +99,7 @@ export default function TradeOperationsPage() {
         {/* ── People & Sourcing ── */}
         <section className="bg-surface py-scale-lg-20 border-b border-outline-variant!">
           <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-center">
-            <div className="lg:col-span-6 flex flex-col gap-scale-sm-5">
+            <div className="reveal-left lg:col-span-6 flex flex-col gap-scale-sm-5">
               <span className="kicker">People &amp; Partnerships</span>
               <h2>People Behind the Mineral Supply Chain</h2>
               <p className="para-text-2">
@@ -104,14 +109,14 @@ export default function TradeOperationsPage() {
                 Clear communication and careful coordination help connect local sourcing with documentation, buyer verification, and export logistics.
               </p>
             </div>
-            <div className="lg:col-span-6">
-              <figure className="rounded-md overflow-hidden border border-outline-variant!">
+            <div className="reveal-right lg:col-span-6">
+              <figure className="group rounded-md overflow-hidden border border-outline-variant!">
                 <div className="relative aspect-[4/3]">
                   <Image
                     src="/images/oec-partner-local-suppliers.png"
                     alt="Workers reviewing mineral samples at a processing facility"
                     fill
-                    className="object-cover"
+                    className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                   />
                 </div>
                 {/* <figcaption className="bg-surface-container-low px-scale-sm-4 py-scale-sm-3 para-text-3">
@@ -168,7 +173,7 @@ export default function TradeOperationsPage() {
               {PROCESS.map((step, index) => (
                 <article
                   key={step.step}
-                  className="h-full min-h-[172px] rounded-md border border-outline-variant! border-t-2 border-t-accent! bg-surface p-scale-sm-6 flex flex-col gap-scale-sm-3 shadow-sm"
+                  className="card-action h-full min-h-[172px] border-t-2 border-t-accent! p-scale-sm-6 flex flex-col gap-scale-sm-3"
                 >
                   <div className="flex items-center justify-between gap-3">
                     <span className="kicker">{step.step}</span>

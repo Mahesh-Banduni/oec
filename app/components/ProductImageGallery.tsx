@@ -148,7 +148,7 @@ export default function ProductImageGallery({ images, alt }: ProductImageGallery
             <img
               src={activeMedia.src}
               alt={activeMedia.alt ?? `${alt}, image ${selectedIndex + 1}`}
-              className="aspect-[4/3] w-full object-cover"
+              className="aspect-[4/3] w-full object-cover transition-transform duration-500 ease-out hover:scale-[1.025]"
             />
           </button>
         )}
@@ -172,8 +172,8 @@ export default function ProductImageGallery({ images, alt }: ProductImageGallery
                       : `View ${item.type} ${index + 1} of ${mediaItems.length}`
                   }
                   aria-pressed={selectedIndex === index}
-                  className={`relative cursor-pointer overflow-hidden rounded border transition-colors ${
-                    selectedIndex === index ? "border-2 border-accent!" : "border-outline-variant!"
+                  className={`relative cursor-pointer overflow-hidden rounded border transition-all duration-200 ease-out hover:-translate-y-0.5 ${
+                    selectedIndex === index ? "border-2 border-accent! shadow-sm" : "border-outline-variant! hover:border-accent/55!"
                   }`}
                 >
                   {renderThumbnail(item, index)}
@@ -191,7 +191,7 @@ export default function ProductImageGallery({ images, alt }: ProductImageGallery
 
       {isOpen && (
         <div
-          className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/95 p-3 sm:p-6"
+          className="lightbox-backdrop-in fixed inset-0 z-[9999] flex items-center justify-center bg-black/95 p-3 sm:p-6"
           role="dialog"
           aria-modal="true"
           aria-label={`${alt} media gallery`}
@@ -199,7 +199,7 @@ export default function ProductImageGallery({ images, alt }: ProductImageGallery
             if (event.target === event.currentTarget) setIsOpen(false);
           }}
         >
-          <div className="flex max-h-full w-full max-w-7xl flex-col gap-3 sm:gap-5">
+          <div className="lightbox-content-in flex max-h-full w-full max-w-7xl flex-col gap-3 sm:gap-5">
             <header className="flex items-center justify-between text-white">
               <p className="font-label text-sm font-medium sm:text-base">
                 {alt} <span className="text-white/65">· {selectedIndex + 1} / {mediaItems.length}</span>

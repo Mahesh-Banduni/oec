@@ -17,14 +17,19 @@ export default function ContactPage() {
           <img
             src="/images/oec-kampala-international-trade-office.jpg"
             alt="O.E.C. international mineral trading office in Kampala, Uganda"
-            className="absolute inset-0 w-full h-full object-cover opacity-15"
+            className="hero-bg-drift absolute inset-0 w-full h-full object-cover opacity-15"
           />
           <div className="relative max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 flex flex-col gap-scale-sm-4 max-w-3xl">
-            <span className="kicker-gold tracking-widest">Direct Communication</span>
-            <h1 className="font-headline font-bold! text-[28px] leading-[36px] lg:text-[44px] lg:leading-[52px] text-on-primary!">
+            <span className="hero-rise kicker-gold tracking-widest" style={{ "--hero-delay": "40ms" } as React.CSSProperties}>
+              Direct Communication
+            </span>
+            <h1
+              className="hero-rise font-headline font-bold! text-[28px] leading-[36px] lg:text-[44px] lg:leading-[52px] text-on-primary!"
+              style={{ "--hero-delay": "110ms" } as React.CSSProperties}
+            >
               Let&apos;s Start a Conversation.
             </h1>
-            <p className="para-text-1 text-on-primary/85!">
+            <p className="hero-rise para-text-1 text-on-primary/85!" style={{ "--hero-delay": "180ms" } as React.CSSProperties}>
               Connect with our team for product enquiries, business partnerships, and international trade opportunities.
             </p>
           </div>
@@ -34,12 +39,12 @@ export default function ContactPage() {
         <section id="contact-form" className="bg-surface py-scale-lg-20">
           <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-start">
             {/* Left column */}
-            <div className="lg:col-span-5 flex flex-col gap-scale-sm-6">
-              <div className="rounded-md overflow-hidden border border-outline-variant!">
+            <div className="reveal-left lg:col-span-5 flex flex-col gap-scale-sm-6">
+              <div className="group rounded-md overflow-hidden border border-outline-variant!">
                 <img
                   src="/images/oec-kampala-office-business-meeting-floor.png"
                   alt="O.E.C. team meeting international mineral buyers in Kampala"
-                  className="w-full aspect-[4/3] object-cover"
+                  className="w-full aspect-[4/3] object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                 />
               </div>
 
@@ -90,7 +95,7 @@ export default function ContactPage() {
             </div>
 
             {/* Right column – Form */}
-            <div className="lg:col-span-7 bg-surface-container-low border border-outline-variant! rounded-md p-scale-md-8 lg:p-scale-md-10 flex flex-col gap-scale-sm-6">
+            <div className="reveal-right lg:col-span-7 bg-surface-container-low border border-outline-variant! rounded-md p-scale-md-8 lg:p-scale-md-10 flex flex-col gap-scale-sm-6">
               <div className="flex flex-col gap-scale-sm-1">
                 <h2 className="text-deep-navy!">Send a Direct Enquiry</h2>
                 <p className="para-text-3">Complete the form below and our international trade team will respond promptly.</p>

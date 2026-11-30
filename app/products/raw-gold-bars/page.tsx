@@ -35,10 +35,10 @@ export default function RawGoldBarsPage() {
         {/* Product Hero */}
         <section className="bg-surface py-scale-lg-16 lg:py-scale-lg-20">
           <div className="section-container grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-start">
-            <div className="lg:col-span-6 flex flex-col gap-scale-sm-4">
+            <div className="hero-rise lg:col-span-6 flex flex-col gap-scale-sm-4" style={{ "--hero-delay": "40ms" } as React.CSSProperties}>
               <ProductImageGallery images={galleryImgs} alt="O.E.C. raw unrefined gold bars sourced in the DRC" />
             </div>
-            <div className="lg:col-span-6 flex flex-col gap-scale-sm-6">
+            <div className="hero-rise lg:col-span-6 flex flex-col gap-scale-sm-6" style={{ "--hero-delay": "120ms" } as React.CSSProperties}>
               <div className="flex flex-col gap-scale-sm-2">
                 <span className="kicker">Unrefined Bullion · DRC Sourced</span>
                 <h1 className="h1 text-primary">Raw Gold Bars</h1>
@@ -76,7 +76,7 @@ export default function RawGoldBarsPage() {
         {/* Quality Verification */}
         <section className="bg-surface-container-low py-scale-lg-16 border-y border-outline-variant!">
           <div className="section-container grid grid-cols-1 lg:grid-cols-12 gap-scale-md-10 items-center">
-            <div className="lg:col-span-7 flex flex-col gap-scale-sm-4">
+            <div className="reveal-left lg:col-span-7 flex flex-col gap-scale-sm-4">
               <span className="kicker">Assay & Inspection</span>
               <h2 className="h2 text-primary">Quality Verification & Client Inspection</h2>
               <p className="para-text-2 text-on-surface-variant">
@@ -85,8 +85,10 @@ export default function RawGoldBarsPage() {
                 directly at our facilities.
               </p>
             </div>
-            <div className="lg:col-span-5">
-              <img src="/images/oec-gold-purity-testing-laboratory-equipment.jpg" alt="O.E.C. gold purity testing laboratory equipment" className="w-full aspect-video object-cover rounded-md border border-outline-variant!" />
+            <div className="reveal-right lg:col-span-5">
+              <div className="group rounded-md overflow-hidden border border-outline-variant!">
+                <img src="/images/oec-gold-purity-testing-laboratory-equipment.jpg" alt="O.E.C. gold purity testing laboratory equipment" className="w-full aspect-video object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]" />
+              </div>
             </div>
           </div>
         </section>

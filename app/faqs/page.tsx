@@ -81,7 +81,7 @@ const faqCategories = [
 function FAQItem({ question, answer }: { question: string; answer: string }) {
   const [open, setOpen] = useState(false);
   return (
-    <div className="bg-surface-container-low border border-outline-variant! rounded-md overflow-hidden">
+    <div className="bg-surface-container-low border border-outline-variant! rounded-md overflow-hidden transition-colors duration-200 hover:border-accent/45!">
       <button
         type="button"
         onClick={() => setOpen(!open)}
@@ -92,18 +92,24 @@ function FAQItem({ question, answer }: { question: string; answer: string }) {
           {question}
         </span>
         <span
-          className="text-accent-text shrink-0 text-[20px] transition-transform duration-150"
+          className="text-accent-text shrink-0 text-[20px] transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)]"
           style={{ transform: open ? "rotate(180deg)" : "rotate(0deg)" }}
           aria-hidden="true"
         >
           ▾
         </span>
       </button>
-      {open && (
-        <div className="px-scale-sm-6 pb-scale-sm-5 pt-scale-sm-3 border-t border-outline-variant!">
-          <p className="para-text-2 text-on-surface-variant">{answer}</p>
+      <div
+        className={`grid transition-[grid-template-rows,opacity] duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+          open ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+        }`}
+      >
+        <div className="overflow-hidden">
+          <div className="px-scale-sm-6 pb-scale-sm-5 pt-scale-sm-3 border-t border-outline-variant!">
+            <p className="para-text-2 text-on-surface-variant">{answer}</p>
+          </div>
         </div>
-      )}
+      </div>
     </div>
   );
 }
@@ -116,16 +122,20 @@ export default function FAQPage() {
         {/* Hero */}
         <section className="relative bg-primary text-on-primary py-scale-lg-20 lg:py-scale-lg-24 border-b border-primary-container! overflow-hidden">
           <div
-            className="absolute inset-0 opacity-20 bg-cover bg-center"
+            className="hero-bg-drift absolute inset-0 opacity-20 bg-cover bg-center"
             style={{
               backgroundImage:
                 "url('/images/oec-global-mineral-trading-partnership-team.png",
             }}
           />
           <div className="relative section-container flex flex-col gap-scale-sm-4 max-w-3xl">
-            <span className="kicker-gold">Buyer & Partner Guide</span>
-            <h1 className="h1 text-on-primary!">Frequently Asked Questions</h1>
-            <p className="para-text-1 text-on-primary/85!">
+            <span className="hero-rise kicker-gold" style={{ "--hero-delay": "40ms" } as React.CSSProperties}>
+              Buyer & Partner Guide
+            </span>
+            <h1 className="hero-rise h1 text-on-primary!" style={{ "--hero-delay": "110ms" } as React.CSSProperties}>
+              Frequently Asked Questions
+            </h1>
+            <p className="hero-rise para-text-1 text-on-primary/85!" style={{ "--hero-delay": "180ms" } as React.CSSProperties}>
               Detailed answers on O.E.C.&apos;s Congolese mineral sourcing,
               product specifications, testing procedures, and international
               export coordination.

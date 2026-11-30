@@ -69,11 +69,16 @@ export default function ProductsPage() {
         {/* ── Hero ── */}
         <section className="bg-primary text-on-primary py-scale-lg-20 lg:py-scale-lg-24 border-b border-primary-container!">
           <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 flex flex-col gap-scale-sm-4 max-w-3xl">
-            <span className="kicker-gold tracking-widest">Mineral Catalogue</span>
-            <h1 className="font-headline font-bold! text-[28px] leading-[36px] lg:text-[44px] lg:leading-[52px] text-on-primary!">
+            <span className="hero-rise kicker-gold tracking-widest" style={{ "--hero-delay": "40ms" } as React.CSSProperties}>
+              Mineral Catalogue
+            </span>
+            <h1
+              className="hero-rise font-headline font-bold! text-[28px] leading-[36px] lg:text-[44px] lg:leading-[52px] text-on-primary!"
+              style={{ "--hero-delay": "110ms" } as React.CSSProperties}
+            >
               Our Products
             </h1>
-            <p className="para-text-1 text-on-primary/80!">
+            <p className="hero-rise para-text-1 text-on-primary/80!" style={{ "--hero-delay": "180ms" } as React.CSSProperties}>
               Explore our range of gold and mineral products. All product availability and specifications are subject to formal verification and confirmation.
             </p>
           </div>

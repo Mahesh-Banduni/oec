@@ -145,20 +145,32 @@ export default function HomePage() {
           <img
             src="/images/oec-drc-refined-gold-bullion-export-hero.jpg"
             alt="O.E.C. refined DRC gold bullion prepared for international export"
-            className="absolute inset-0 w-full h-full object-cover opacity-35"
+            className="hero-bg-drift absolute inset-0 w-full h-full object-cover opacity-35"
           />
           <div className="relative max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 pb-scale-lg-24 lg:pb-scale-lg-40 pt-scale-lg-40 sm:pt-scale-lg-50 lg:pt-scale-lg-60 grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-center">
             <div className="lg:col-span-8 flex flex-col gap-scale-sm-6">
-              <span className="kicker-gold tracking-widest">
+              <span
+                className="hero-rise kicker-gold tracking-widest"
+                style={{ "--hero-delay": "40ms" } as React.CSSProperties}
+              >
                 Established 2007 · Democratic Republic of the Congo &amp; Kampala
               </span>
-              <h1 className="font-headline font-bold! text-[32px]! leading-[40px]! tracking-[-0.25px]! lg:text-[56px]! lg:leading-[64px]! lg:tracking-[-0.5px]! text-on-primary! text-balance">
+              <h1
+                className="hero-rise font-headline font-bold! text-[32px]! leading-[40px]! tracking-[-0.25px]! lg:text-[56px]! lg:leading-[64px]! lg:tracking-[-0.5px]! text-on-primary! text-balance"
+                style={{ "--hero-delay": "110ms" } as React.CSSProperties}
+              >
                 Connecting African Mineral Resources to Global Markets.
               </h1>
-              <p className="para-text-1 text-on-primary/85! max-w-2xl text-pretty">
+              <p
+                className="hero-rise para-text-1 text-on-primary/85! max-w-2xl text-pretty"
+                style={{ "--hero-delay": "180ms" } as React.CSSProperties}
+              >
                 Your connection to gold and mineral trading opportunities through professional sourcing, verification, and international trade coordination.
               </p>
-              <div className="flex flex-wrap items-center gap-scale-sm-4 pt-scale-sm-2">
+              <div
+                className="hero-rise flex flex-wrap items-center gap-scale-sm-4 pt-scale-sm-2"
+                style={{ "--hero-delay": "250ms" } as React.CSSProperties}
+              >
                 <Link href="/products" className="btn-primary">
                   Explore Our Products
                   <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
@@ -172,7 +184,10 @@ export default function HomePage() {
             </div>
 
             {/* Stats Card */}
-            <div className="lg:col-span-4 bg-primary-container/90 border border-accent/30! rounded-md p-scale-sm-6 flex flex-col gap-scale-sm-5">
+            <div
+              className="hero-rise lg:col-span-4 bg-primary-container/90 border border-accent/30! rounded-md p-scale-sm-6 flex flex-col gap-scale-sm-5 backdrop-blur-xs"
+              style={{ "--hero-delay": "220ms" } as React.CSSProperties}
+            >
               <div className="border-b border-on-primary/15! pb-scale-sm-4">
                 <span className="kicker-gold tracking-wider">Operational Footprint</span>
                 <p className="font-headline font-semibold text-[22px] leading-[30px] text-on-primary mt-scale-sm-1">5 DRC Mining Hubs</p>
@@ -195,7 +210,7 @@ export default function HomePage() {
         {/* ── Company Intro ── */}
         <section className="bg-surface py-scale-lg-20 lg:py-scale-lg-24">
           <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-center">
-            <div className="lg:col-span-6 flex flex-col gap-scale-sm-5">
+            <div className="reveal-left lg:col-span-6 flex flex-col gap-scale-sm-5">
               <span className="kicker">About O.E.C.</span>
               <h2 className="text-balance">Your Partner in Mineral Trading.</h2>
               <h4 className="text-deep-navy!">
@@ -207,19 +222,19 @@ export default function HomePage() {
               <p className="para-text-2">
                 Beginning in the Luhihi mining area and the village of Rambo in Kalonge before expanding to Kamituga in 2010, our enterprise connects Congolese mineral suppliers with qualified international buyers across Uganda, Burundi, Nigeria, Canada, Algeria, and global markets.
               </p>
-              <Link href="/about" className="inline-flex items-center gap-scale-sm-2 font-label font-semibold text-[14px] leading-[20px] tracking-[0.2px] text-deep-navy hover:text-accent-text transition-colors duration-150">
+              <Link href="/about" className="group inline-flex items-center gap-scale-sm-2 font-label font-semibold text-[14px] leading-[20px] tracking-[0.2px] text-deep-navy hover:text-accent-text transition-colors duration-150">
                 Discover Our Company &amp; History
-                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                <svg className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
                 </svg>
               </Link>
             </div>
-            <div className="lg:col-span-6">
-              <div className="rounded-md overflow-hidden border border-outline-variant!">
+            <div className="reveal-right lg:col-span-6">
+              <div className="group rounded-md overflow-hidden border border-outline-variant!">
                 <img
                   src="/images/oec-congo-mineral-trading-business-team-meeting.png"
                   alt="O.E.C. mineral trading team reviewing export documents"
-                  className="w-full aspect-[4/3] object-cover"
+                  className="w-full aspect-[4/3] object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                 />
               </div>
             </div>
@@ -311,7 +326,7 @@ export default function HomePage() {
         {/* ── Global Trade ── */}
         <section className="bg-primary text-on-primary py-scale-lg-20 lg:py-scale-lg-24">
           <div className="max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 grid grid-cols-1 lg:grid-cols-12 gap-scale-md-12 items-center">
-            <div className="lg:col-span-5 flex flex-col gap-scale-sm-5">
+            <div className="reveal-left lg:col-span-5 flex flex-col gap-scale-sm-5">
               <span className="kicker-gold">Global Reach</span>
               <h2 className="text-on-primary!">Global Trade &amp; Operations</h2>
               <p className="para-text-2 text-on-primary/80!">
@@ -324,12 +339,12 @@ export default function HomePage() {
                 </svg>
               </Link>
             </div>
-            <div className="lg:col-span-7">
-              <div className="rounded-md overflow-hidden border border-accent/30!">
+            <div className="reveal-right lg:col-span-7">
+              <div className="group rounded-md overflow-hidden border border-accent/30!">
                 <img
                   src="/images/oec-drc-east-africa-mineral-trade-corridor.png"
                   alt="O.E.C. mineral trade corridor across the DRC and East Africa"
-                  className="w-full aspect-video object-cover"
+                  className="w-full aspect-video object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                 />
               </div>
             </div>

@@ -117,18 +117,18 @@ export default function Navbar() {
                   ].join(" ")}
                 >
                   <span>{link.label}</span>
-                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                  <svg className="w-4 h-4 transition-transform duration-200 ease-out group-hover:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                     <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
                   </svg>
                 </Link>
                 {/* Dropdown — always uses solid surface; unaffected by transparent state */}
-                <div className="hidden group-hover:block absolute left-0 top-full pt-scale-sm-2 w-64 z-50">
-                  <div className="bg-surface text-on-surface border border-outline-variant! rounded-md shadow-[0_8px_24px_rgba(16,28,44,0.06)] py-scale-sm-2">
+                <div className="opacity-0 invisible translate-y-1.5 pointer-events-none group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:pointer-events-auto group-focus-within:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:pointer-events-auto transition-all duration-200 ease-out absolute left-0 top-full pt-scale-sm-2 w-64 z-50">
+                  <div className="bg-surface text-on-surface border border-outline-variant! rounded-md shadow-[0_12px_32px_rgba(16,28,44,0.12)] py-scale-sm-2">
                     {link.children.map((child) => (
                       <Link
                         key={child.href}
                         href={child.href}
-                        className="block px-scale-sm-4 py-scale-sm-2.5 font-body text-[14px] leading-[20px] text-on-surface hover:bg-surface-container-low hover:text-deep-navy transition-colors duration-150"
+                        className="block px-scale-sm-4 py-scale-sm-2.5 font-body text-[14px] leading-[20px] text-on-surface hover:bg-surface-container-low hover:text-deep-navy hover:pl-scale-sm-5 transition-all duration-150"
                       >
                         {child.label}
                       </Link>
@@ -159,7 +159,7 @@ export default function Navbar() {
         <div className="flex items-center gap-scale-sm-3">
           <Link
             href="/contact"
-            className="hidden sm:inline-flex items-center justify-center gap-scale-sm-2 bg-accent text-on-accent font-label font-semibold text-[14px] leading-[20px] tracking-[0.2px] px-scale-sm-5 py-scale-sm-2.5 rounded transition-opacity duration-150 ease-out hover:opacity-90"
+            className="hidden sm:inline-flex items-center justify-center gap-scale-sm-2 bg-accent text-on-accent font-label font-semibold text-[14px] leading-[20px] tracking-[0.2px] px-scale-sm-5 py-scale-sm-2.5 rounded transition-all duration-200 ease-out hover:-translate-y-0.5 hover:brightness-105 hover:shadow-[0_8px_20px_-4px_rgba(201,163,78,0.4)] active:translate-y-0 active:scale-[0.98]"
           >
             Request an Enquiry
           </Link>
@@ -183,7 +183,7 @@ export default function Navbar() {
 
       {/* Mobile Nav — always solid/opaque, regardless of hero state */}
       {mobileOpen && (
-        <div className="lg:hidden bg-primary text-on-primary border-t border-primary-container! px-scale-sm-6 py-scale-sm-4 flex flex-col gap-scale-sm-3">
+        <div className="menu-slide-in lg:hidden bg-primary text-on-primary border-t border-primary-container! px-scale-sm-6 py-scale-sm-4 flex flex-col gap-scale-sm-3">
           {NAV_LINKS.map((link) => (
             <Link
               key={link.href}
