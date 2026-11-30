@@ -23,19 +23,19 @@ const relatedProducts = [
   },
   {
     href: "/products/gold-dust-powder",
-    img: "/images/oec-drc-gold-dust-powder-1.jpg",
+    img: "/images/oec-drc-gold-dust-powder-1.png",
     title: "Gold Dust & Powder",
     sub: "Alluvial gold for refineries",
   },
   {
     href: "/products/coltan",
-    img: "/images/oec-congo-coltan-mineral-ore-1.jpg",
+    img: "/images/oec-congo-coltan-mineral-ore-1.png",
     title: "Coltan Ore",
     sub: "Strategic industrial mineral",
   },
 ];
 
-const heroImg = "/images/oec-drc-refined-gold-bullion-bar-1.jpg";
+const heroImg = "/images/oec-drc-refined-gold-bullion-bar-1.png";
 const galleryImgs = [
   heroImg,
   "/images/oec-drc-refined-gold-bullion-bar-2.png",

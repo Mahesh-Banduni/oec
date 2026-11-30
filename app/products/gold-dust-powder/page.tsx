@@ -14,11 +14,26 @@ const specs = [
   { label: "Export & Delivery", value: "Coordinated to buyer's designated destination" },
 ];
 
-const heroImg = "/images/oec-drc-gold-dust-powder-1.jpg";
+const heroImg = "/images/oec-drc-gold-dust-powder-1.png";
 
 export default function GoldDustPowderPage() {
   const [submitted, setSubmitted] = useState(false);
-  const galleryImgs = [heroImg, "/images/oec-drc-gold-dust-powder-2.png", "/images/oec-drc-gold-dust-powder-3.jpg"];
+  const galleryImgs = [
+    heroImg,
+    "/images/oec-drc-gold-dust-powder-2.png",
+    {
+      src: "/images/oec-drc-gold-dust-powder-3.mp4",
+      type: "video" as const,
+    },
+    {
+      src: "/images/oec-drc-gold-dust-powder-4.mp4",
+      type: "video" as const,
+    },
+    {
+      src: "/images/oec-drc-gold-dust-powder-5.mp4",
+      type: "video" as const,
+    },
+  ];
   return (
     <div className="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
       <Navbar />
@@ -145,9 +160,9 @@ export default function GoldDustPowderPage() {
         </section>
 
         <RelatedMineralProducts products={[
-          { href: "/products/refined-gold-bars", img: "/images/oec-drc-refined-gold-bullion-bar-1.jpg", title: "Refined Gold Bars", sub: "995, 999, 999.9 purities" },
+          { href: "/products/refined-gold-bars", img: "/images/oec-drc-refined-gold-bullion-bar-1.png", title: "Refined Gold Bars", sub: "995, 999, 999.9 purities" },
           { href: "/products/raw-gold-bars", img: "/images/oec-drc-raw-gold-bullion-bar-1.jpg", title: "Raw Gold Bars", sub: "Unrefined DRC gold bullion" },
-          { href: "/products/coltan", img: "/images/oec-congo-coltan-mineral-ore-1.jpg", title: "Coltan Ore", sub: "Strategic industrial mineral" },
+          { href: "/products/coltan", img: "/images/oec-congo-coltan-mineral-ore-1.png", title: "Coltan Ore", sub: "Strategic industrial mineral" },
         ]} />
       </main>
       <Footer />

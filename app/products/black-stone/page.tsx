@@ -146,8 +146,8 @@ export default function BlackStonePage() {
         </section>
 
         <RelatedMineralProducts products={[
-          { href: "/products/coltan", img: "/images/oec-congo-coltan-mineral-ore-1.jpg", title: "Coltan Ore", sub: "Strategic industrial mineral" },
-          { href: "/products/refined-gold-bars", img: "/images/oec-drc-refined-gold-bullion-bar-1.jpg", title: "Refined Gold Bars", sub: "995, 999, 999.9 purities" },
+          { href: "/products/coltan", img: "/images/oec-congo-coltan-mineral-ore-1.png", title: "Coltan Ore", sub: "Strategic industrial mineral" },
+          { href: "/products/refined-gold-bars", img: "/images/oec-drc-refined-gold-bullion-bar-1.png", title: "Refined Gold Bars", sub: "995, 999, 999.9 purities" },
           { href: "/products/raw-gold-bars", img: "/images/oec-drc-raw-gold-bullion-bar-1.jpg", title: "Raw Gold Bars", sub: "Unrefined DRC gold bullion" },
         ]} />
       </main>

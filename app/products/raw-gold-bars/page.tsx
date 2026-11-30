@@ -146,9 +146,9 @@ export default function RawGoldBarsPage() {
         </section>
 
         <RelatedMineralProducts products={[
-          { href: "/products/refined-gold-bars", img: "/images/oec-drc-refined-gold-bullion-bar-1.jpg", title: "Refined Gold Bars", sub: "995, 999, 999.9 purities" },
-          { href: "/products/gold-dust-powder", img: "/images/oec-drc-gold-dust-powder-1.jpg", title: "Gold Dust & Powder", sub: "Alluvial gold for refineries" },
-          { href: "/products/coltan", img: "/images/oec-congo-coltan-mineral-ore-1.jpg", title: "Coltan Ore", sub: "Strategic industrial mineral" },
+          { href: "/products/refined-gold-bars", img: "/images/oec-drc-refined-gold-bullion-bar-1.png", title: "Refined Gold Bars", sub: "995, 999, 999.9 purities" },
+          { href: "/products/gold-dust-powder", img: "/images/oec-drc-gold-dust-powder-1.png", title: "Gold Dust & Powder", sub: "Alluvial gold for refineries" },
+          { href: "/products/coltan", img: "/images/oec-congo-coltan-mineral-ore-1.png", title: "Coltan Ore", sub: "Strategic industrial mineral" },
         ]} />
       </main>
       <Footer />

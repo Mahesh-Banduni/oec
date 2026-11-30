@@ -13,13 +13,13 @@ const specs = [
   { label: "Documentation", value: "Export & transport documentation per applicable regulations" },
 ];
 
-const heroImg = "/images/oec-congo-coltan-mineral-ore-1.jpg";
+const heroImg = "/images/oec-congo-coltan-mineral-ore-1.png";
 const logisticsImg =
   "/images/oec-congo-mineral-export-documentation.png";
 
 export default function ColtanPage() {
   const [submitted, setSubmitted] = useState(false);
-  const galleryImgs = [heroImg, "/images/oec-congo-coltan-mineral-ore-2.jpg", "/images/oec-congo-coltan-mineral-ore-3.jpg"];
+  const galleryImgs = [heroImg, "/images/oec-congo-coltan-mineral-ore-2.png", "/images/oec-congo-coltan-mineral-ore-3.png"];
   return (
     <div className="bg-surface text-on-surface font-body antialiased min-h-screen flex flex-col">
       <Navbar />
@@ -147,7 +147,7 @@ export default function ColtanPage() {
 
         <RelatedMineralProducts products={[
           { href: "/products/black-stone", img: "/images/oec-congo-black-stone-mineral-specimen-1.jpg", title: "Black Stone", sub: "Congolese mineral resource" },
-          { href: "/products/refined-gold-bars", img: "/images/oec-drc-refined-gold-bullion-bar-1.jpg", title: "Refined Gold Bars", sub: "995, 999, 999.9 purities" },
+          { href: "/products/refined-gold-bars", img: "/images/oec-drc-refined-gold-bullion-bar-1.png", title: "Refined Gold Bars", sub: "995, 999, 999.9 purities" },
           { href: "/products/raw-gold-bars", img: "/images/oec-drc-raw-gold-bullion-bar-1.jpg", title: "Raw Gold Bars", sub: "Unrefined DRC gold bullion" },
         ]} />
       </main>

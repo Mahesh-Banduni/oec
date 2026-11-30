@@ -15,7 +15,7 @@ const PRODUCTS = [
     title: "Refined Gold Bars",
     body: "Refined gold bullion bars available in 1 kg, 12.5 kg, and 100 kg sizes for international wholesale buyers.",
     href: "/products/refined-gold-bars",
-    img: "/images/oec-drc-refined-gold-bullion-bar-1.jpg",
+    img: "/images/oec-drc-refined-gold-bullion-bar-1.png",
     alt: "Refined Gold Bars",
   },
   {
@@ -31,7 +31,7 @@ const PRODUCTS = [
     title: "Gold Dust / Powder",
     body: "Natural gold dust and powder prepared for assay testing and wholesale export coordination above 200 kg.",
     href: "/products/gold-dust-powder",
-    img: "/images/oec-drc-gold-dust-powder-1.jpg",
+    img: "/images/oec-drc-gold-dust-powder-1.png",
     alt: "Gold Dust and Powder",
   },
   {
@@ -39,7 +39,7 @@ const PRODUCTS = [
     title: "Coltan",
     body: "Congolese coltan mineral ore procured from verified regional hubs with full export documentation.",
     href: "/products/coltan",
-    img: "/images/oec-congo-coltan-mineral-ore-1.jpg",
+    img: "/images/oec-congo-coltan-mineral-ore-1.png",
     alt: "Coltan Ore",
   },
   {
