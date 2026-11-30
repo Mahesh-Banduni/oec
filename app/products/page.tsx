@@ -92,7 +92,7 @@ export default function ProductsPage() {
                 </div>
                 <div className="flex flex-1 flex-col p-scale-sm-5 lg:p-scale-sm-6">
                   <span className="kicker tabular-nums mb-scale-sm-2">{p.kicker}</span>
-                  <h2 className="text-deep-navy! text-[22px]! leading-[30px]!">{p.title}</h2>
+                  <h4 className="text-deep-navy!">{p.title}</h4>
                   <p className="para-text-3 mt-scale-sm-2 flex-1">{p.body}</p>
                   <footer className="mt-scale-sm-4 border-t border-outline-variant pt-scale-sm-3">
                     <Link href={p.href} className="group/link inline-flex min-h-10 items-center justify-start gap-scale-sm-2 font-label font-semibold text-[12px] leading-[16px] uppercase tracking-[1px] text-primary transition-colors duration-150 hover:text-accent-text focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">

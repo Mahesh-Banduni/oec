@@ -1403,7 +1403,7 @@ section[id] {
   h1,
   .h1 {
     @apply font-headline font-semibold
-      text-[28px] leading-[36px] tracking-normal
+      text-[26px] leading-[32px] tracking-normal
       sm:text-[28px] sm:leading-[36px]
       md:text-[28px] md:leading-[36px]
       lg:text-[44px] lg:leading-[52px] lg:tracking-[-0.25px]
@@ -1414,7 +1414,7 @@ section[id] {
   h2,
   .h2 {
     @apply font-headline font-semibold
-      text-[26px] leading-[34px] tracking-normal
+      text-[24px] leading-[32px] tracking-normal
       sm:text-[26px] sm:leading-[34px]
       md:text-[26px] md:leading-[34px]
       lg:text-[36px] lg:leading-[44px] lg:tracking-[-0.25px]
@@ -1436,10 +1436,10 @@ section[id] {
   h4,
   .h4 {
     @apply font-headline font-semibold
-      text-[22px] leading-[30px] tracking-normal
-      sm:text-[22px] sm:leading-[30px]
-      md:text-[22px] md:leading-[30px]
-      lg:text-[22px] lg:leading-[30px]
+      text-[19px] leading-[24px] tracking-normal
+      sm:text-[20px] sm:leading-[26px]
+      md:text-[21px] md:leading-[27px]
+      lg:text-[21.5px] lg:leading-[28px]
       xl:text-[22px] xl:leading-[30px]
       text-primary;
   }
@@ -1463,57 +1463,57 @@ section[id] {
 
   .para-text-1 {
     @apply font-body font-normal
-      text-[18px] leading-[28px]
-      sm:text-[18px] sm:leading-[28px]
-      md:text-[18px] md:leading-[28px]
-      lg:text-[18px] lg:leading-[28px]
-      xl:text-[18px] xl:leading-[28px]
+      text-[15px] leading-[22px]
+      sm:text-[16px] sm:leading-[24px]
+      md:text-[17px] md:leading-[26px]
+      lg:text-[17.5px] lg:leading-[28px]
+      xl:text-[18px] xl:leading-[30px]
       text-on-surface-variant;
   }
 
   .para-text-2 {
     @apply font-body font-normal
-      text-[16px] leading-[26px]
-      sm:text-[16px] sm:leading-[26px]
-      md:text-[16px] md:leading-[26px]
-      lg:text-[16px] lg:leading-[26px]
-      xl:text-[16px] xl:leading-[26px]
+      text-[14.5px] leading-[23px]
+      sm:text-[14.5px] sm:leading-[23px]
+      md:text-[15px] md:leading-[24px]
+      lg:text-[15.5px] lg:leading-[26px]
+      xl:text-[16px] xl:leading-[28px]
       text-on-surface-variant;
   }
 
   .para-text-3 {
     @apply font-body font-normal
-      text-[14px] leading-[20px]
-      sm:text-[14px] sm:leading-[20px]
-      md:text-[14px] md:leading-[20px]
-      lg:text-[14px] lg:leading-[20px]
-      xl:text-[14px] xl:leading-[20px]
+      text-[13px] leading-[19px]
+      sm:text-[13.25px] sm:leading-[19px]
+      md:text-[13.5px] md:leading-[20px]
+      lg:text-[13.75px] lg:leading-[22px]
+      xl:text-[14px] xl:leading-[24px]
       text-on-surface-variant;
   }
 
   .para-text-4 {
     @apply font-body font-normal
-      text-[14px] leading-[20px]
-      sm:text-[14px] sm:leading-[20px]
-      md:text-[14px] md:leading-[20px]
-      lg:text-[14px] lg:leading-[20px]
-      xl:text-[14px] xl:leading-[20px]
+      text-[13px] leading-[19px]
+      sm:text-[13.25px] sm:leading-[19px]
+      md:text-[13.5px] md:leading-[20px]
+      lg:text-[13.75px] lg:leading-[22px]
+      xl:text-[14px] xl:leading-[24px]
       text-on-surface-variant;
   }
 
   .para-text-5 {
     @apply font-body font-normal
-      text-[12px] leading-[16px]
-      sm:text-[12px] sm:leading-[16px]
-      md:text-[12px] md:leading-[16px]
-      lg:text-[12px] lg:leading-[16px]
-      xl:text-[12px] xl:leading-[16px]
+      text-[11px] leading-[15px]
+      sm:text-[11.25px] sm:leading-[15px]
+      md:text-[11.5px] md:leading-[16px]
+      lg:text-[11.75px] lg:leading-[18px]
+      xl:text-[12px] xl:leading-[20px]
       text-on-surface-variant;
   }
 
   .kicker,
   .kicker-gold {
-    @apply font-label font-semibold text-[12px] leading-4 uppercase tracking-[0.5px];
+    @apply font-label font-semibold text-[11px] sm:text-[11.5px] lg:text-[12px] leading-4 uppercase tracking-[0.5px];
   }
 
   .kicker {
