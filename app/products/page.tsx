@@ -95,7 +95,7 @@ export default function ProductsPage() {
                   <h4 className="text-deep-navy!">{p.title}</h4>
                   <p className="para-text-3 mt-scale-sm-2 flex-1">{p.body}</p>
                   <footer className="mt-scale-sm-4 border-t border-outline-variant pt-scale-sm-3">
-                    <Link href={p.href} className="group/link inline-flex min-h-10 items-center justify-start gap-scale-sm-2 font-label font-semibold text-[12px] leading-[16px] uppercase tracking-[1px] text-primary transition-colors duration-150 hover:text-accent-text focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                    <Link href={p.href} className="group/link inline-flex min-h-10 items-center justify-start gap-scale-sm-2 font-label font-semibold text-[11px] sm:text-[11.5px] md:text-[12px] leading-[16px] uppercase tracking-[0.75px] md:tracking-[1px] text-primary transition-colors duration-150 hover:text-accent-text focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
                       {p.ctaLabel ?? "View Details"}
                       <svg className="w-4 h-4 transition-transform duration-200 group-hover/link:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                         <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />

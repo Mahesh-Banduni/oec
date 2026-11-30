@@ -1436,7 +1436,7 @@ section[id] {
   h4,
   .h4 {
     @apply font-headline font-semibold
-      text-[19px] leading-[24px] tracking-normal
+      text-[20px] leading-[26px] tracking-normal
       sm:text-[20px] sm:leading-[26px]
       md:text-[21px] md:leading-[27px]
       lg:text-[21.5px] lg:leading-[28px]
