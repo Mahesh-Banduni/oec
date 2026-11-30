@@ -76,7 +76,7 @@ export default function Navbar() {
   return (
     <>
     {/* Keep the home hero behind the fixed navbar without shifting layout on scroll. */}
-    <div aria-hidden="true" className={isHome ? "h-0" : "h-scale-lg-24"} />
+    <div aria-hidden="true" className={isHome ? "h-0" : "h-scale-lg-27"} />
     <header
       className={[
         "fixed top-0 inset-x-0 z-50",
@@ -86,7 +86,7 @@ export default function Navbar() {
           : "bg-primary border-b border-primary-container! backdrop-blur-sm",
       ].join(" ")}
     >
-      <div className={`max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 ${isTransparent ? "h-scale-lg-28 sm:h-scale-lg-34 lg:h-scale-lg-44 py-scale-sm-4" :"h-scale-lg-24 py-scale-sm-2"} flex items-center justify-between gap-scale-sm-6`}>
+      <div className={`max-w-7xl mx-auto px-scale-sm-6 lg:px-scale-md-8 ${isTransparent ? "h-scale-lg-28 sm:h-scale-lg-34 lg:h-scale-lg-44 py-scale-sm-4" :"h-scale-lg-27 py-scale-sm-3"} flex items-center justify-between gap-scale-sm-6`}>
         {/* Logo */}
         <Link href="/" className="flex items-center gap-scale-sm-3 shrink-0">
           <div className={`${isTransparent ? "w-scale-lg-24 h-scale-lg-24 sm:w-scale-lg-30 sm:h-scale-lg-30 lg:w-scale-lg-40 lg:h-scale-lg-40" :"w-scale-lg-24 h-scale-lg-24"} flex items-center justify-center`}>

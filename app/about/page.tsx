@@ -175,7 +175,7 @@ export default function AboutPage() {
               <p className="para-text-2">
                 Mr. Christian Kamili Byashara founded O.E.C. in Bukavu with the objective of building a structured, transparent bridge between Congolese mineral producers and international wholesale buyers. In addition to leading O.E.C., he is involved in international investment and business initiatives including Dynance Global and Millennium Cooperation.
               </p>
-              <blockquote className="border-l-2 border-accent! pl-scale-sm-5 py-scale-sm-1 font-headline font-semibold text-[22px] leading-[30px] text-deep-navy italic">
+              <blockquote className="border-l-2 border-accent! pl-scale-sm-5 py-scale-sm-1 h4 text-deep-navy! italic!">
                 &ldquo;Our commitment is to coordinate reliable product verification, transparent communication, and compliant export delivery for every international partner.&rdquo;
               </blockquote>
             </div>
